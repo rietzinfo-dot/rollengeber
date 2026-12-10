@@ -1,1 +1,1084 @@
-<!DOCTYPE html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=https://eigene-regie.de/"><link rel="canonical" href="https://eigene-regie.de/"><p>Weiter zu <a href="https://eigene-regie.de/">eigene-regie.de</p>
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Eigene Regie · Rollengeber werden · Persönliches Budget</title>
+<meta name="claude:search" content="Landingpage „Eigene Regie“ für Unternehmen, die als Rollengeber die Begleitung von Menschen auf dem Weg zum Persönlichen Budget bezahlen. Schwarz-weiße Bilder, Abspann wie im Kino mit Schirmherren und Rollengebern, Kasse zum Mitmachen und Gesetze im Wortlaut.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://eigene-regie.de/">
+<meta property="og:title" content="Eigene Regie · Rollengeber werden">
+<meta property="og:description" content="Teilhabe ist kein Gefallen. Sie ist ein Recht. Unternehmen aus der Region ermöglichen die Begleitung zum Persönlichen Budget.">
+<meta property="og:image" content="https://eigene-regie.de/bilder/teilen.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="de_DE">
+<meta name="description" content="Teilhabe ist kein Gefallen. Sie ist ein Recht. Unternehmen aus der Region ermöglichen die Begleitung zum Persönlichen Budget.">
+<link rel="stylesheet" href="schriften/schriften.css">
+<style>
+/* VOICE  Anlass: Einladung an Unternehmer, warm und klar
+   IDEA   Aufbau wie eine moderne Spendenseite: wenige große Blöcke, eine Kasse in vier Schritten
+   PICTURE großes Foto als Karte unter der Schlagzeile, Textkarte darauf
+   COLOUR Naturweiß, Anthrazit, Orange (führt), Tiefblau (trägt)
+   TYPE   Archivo schmal 800 in Großbuchstaben + Atkinson Hyperlegible
+   LAYOUT Leiste, Schlagzeile mittig, Fotokarte; danach Zahlen, Was es ist, Ablauf, Rollengeber, Kasse, Kontakt */
+@font-face{font-family:"Ziffern";src:local("Arial"),local("ArialMT"),local("Helvetica"),local("Liberation Sans"),local("Arimo");font-weight:400;unicode-range:U+0030-0039}
+@font-face{font-family:"Ziffern";src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Bold"),local("Liberation Sans Bold"),local("Arimo Bold");font-weight:700;unicode-range:U+0030-0039}
+:root{--natur:#F3EBDD;--hell:#FBF7F0;--weiss:#fff;--orange:#E76C35;--orange-text:#B14A17;--orange-knopf:#C2521C;--orange-zart:#F6D8C6;--tiefblau:#263D50;--anthrazit:#343431;--grau:#5F5C55;--linie:#DCCFBA;--salbei-hell:#DFE5DD;--warmgelb:#D9B66F;
+--kopf:"Archivo","Arial Narrow",Arial,sans-serif;--schrift:"Ziffern","Atkinson Hyperlegible",Verdana,Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--natur);color:var(--anthrazit);font:18px/1.6 var(--schrift);overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--tiefblau);outline-offset:3px}
+p{margin:0 0 14px}
+.innen{max-width:1180px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.gross{font-family:var(--kopf);font-stretch:72%;font-weight:800;text-transform:uppercase;line-height:.95;letter-spacing:-.005em;margin:0}
+h2.gross{font-size:clamp(36px,5.4vw,60px);margin-bottom:20px}
+h3{font-family:var(--kopf);font-weight:800;font-size:22px;line-height:1.15;margin:0 0 8px}
+.knopf{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:10px;background:var(--orange-knopf);color:#fff;font-family:var(--kopf);font-weight:800;font-size:18px;text-decoration:none;border:0;cursor:pointer}
+.knopf:hover{background:var(--orange-text)}
+.knopf.blau{background:var(--tiefblau)}
+.knopf.rand{background:transparent;color:var(--anthrazit);border:2px solid var(--anthrazit)}
+.textlink{font-weight:700;text-decoration:none;border-bottom:2px solid currentColor}
+.klein{font-size:15px;color:var(--grau)}
+mark{background:linear-gradient(transparent 52%,rgba(231,108,53,.5) 52%);color:inherit;font-weight:700;padding:0 .1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+mark.problem{background:var(--tiefblau);color:var(--natur);padding:.04em .32em}
+
+/* Leiste */
+.leiste{position:sticky;top:0;z-index:10;background:var(--hell);border-bottom:1px solid var(--linie)}
+.leiste .innen{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px}
+.marke{font-family:var(--kopf);font-stretch:72%;font-weight:800;font-size:24px;text-transform:uppercase;text-decoration:none;display:flex;align-items:center;gap:8px}
+.marke::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--orange)}
+.leiste nav{display:flex;gap:26px}
+.leiste nav a{text-decoration:none;font-weight:700;font-size:16px}
+.leiste nav a:hover{color:var(--orange-text)}
+.leiste .knopf{min-height:44px;padding:8px 18px;font-size:16px}
+@media(max-width:760px){.leiste nav{display:none}}
+
+/* Start */
+.start{background:linear-gradient(var(--orange) 0 clamp(420px,52vw,640px),var(--natur) clamp(420px,52vw,640px));padding-top:clamp(40px,6vw,72px)}
+@media(max-width:820px){.start{background:linear-gradient(var(--orange) 0 calc(56vw + 150px),var(--natur) calc(56vw + 150px))}.fotokarte.oben .textkarte{margin-top:-28px}}
+.start h1{font-size:clamp(52px,10vw,124px);color:#fff;text-align:center;margin-bottom:clamp(28px,4vw,48px)}
+.linie{position:relative;display:inline-block}
+.linie svg{position:absolute;left:-2%;bottom:-.16em;width:104%;height:.2em}
+.orange-wort{color:var(--orange-knopf)}
+.start{overflow-x:clip}
+.aufschrei{width:100vw;font-size:clamp(34px,4.6vw,70px)!important;margin:clamp(44px,6vw,80px) 0 0 calc(50% - 50vw);padding:clamp(50px,7vw,110px) max(5vw,calc(50vw - 640px));
+  background-color:#1B1C1A;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='k'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23k)'/%3E%3C/svg%3E"),radial-gradient(ellipse at 50% 40%,#2A2B28 0%,#141513 80%);
+  font-family:var(--kopf);font-stretch:72%;font-weight:800;text-transform:uppercase;font-size:clamp(38px,6.2vw,96px);line-height:.98;letter-spacing:.005em;color:var(--orange);
+  text-align:center;text-wrap:balance;hyphens:manual;text-shadow:0 0 28px rgba(231,108,53,.25)}
+.aufschrei .flacker{display:block;font-size:1.55em;line-height:1;margin-top:.12em;white-space:nowrap;color:#FF7A3D;text-shadow:0 0 22px rgba(255,122,61,.55)}
+.aufatmen{width:100vw;margin:clamp(44px,6vw,80px) 0 0 calc(50% - 50vw);padding:clamp(60px,8vw,120px) max(5vw,calc(50vw - 640px));text-align:center;
+  background-color:#1B1C1A;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='k'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23k)'/%3E%3C/svg%3E"),radial-gradient(ellipse at 50% 40%,#2A2B28 0%,#141513 80%);
+  font-family:var(--kopf);font-stretch:72%;font-weight:800;text-transform:uppercase;line-height:.98}
+.aufatmen .vorzeile{display:block;color:#fff;font-size:min(34px,2.6vw);margin-bottom:.35em;letter-spacing:.02em}
+.aufatmen .licht{display:block;color:#FFF6E6;font-size:clamp(46px,8.4vw,128px);text-shadow:0 0 6px #FFE2B8,0 0 22px rgba(255,190,110,.7),0 0 60px rgba(255,150,70,.45)}
+.aufatmen .licht.klein{font-size:clamp(30px,4.6vw,70px);margin-top:.15em}
+.aufatmen.an .licht{animation-name:aufgehen,atmen;animation-duration:3.2s,7s;animation-timing-function:ease-out,ease-in-out;animation-iteration-count:1,infinite;animation-delay:0s,3.2s;animation-fill-mode:both,none}
+.aufatmen.an .licht.klein{animation-delay:.9s,4.1s}
+@keyframes aufgehen{0%{opacity:.08;text-shadow:none;filter:blur(2px)}35%{opacity:.5}100%{opacity:1;filter:none;text-shadow:0 0 6px #FFE2B8,0 0 22px rgba(255,190,110,.7),0 0 60px rgba(255,150,70,.45)}}
+@keyframes atmen{0%,100%{text-shadow:0 0 6px #FFE2B8,0 0 22px rgba(255,190,110,.7),0 0 60px rgba(255,150,70,.45)}50%{text-shadow:0 0 8px #FFE9C8,0 0 30px rgba(255,200,120,.85),0 0 90px rgba(255,160,80,.55)}}
+@media(prefers-reduced-motion:reduce){.aufatmen.an .licht{animation:none}}
+.aufatmen.blau{position:relative;isolation:isolate}
+body{overflow-x:clip}
+.zahlen-band .vorzeile.zweite{margin:.45em 0 .25em;font-size:min(30px,2.05vw);white-space:nowrap}
+@media(max-width:600px){.zahlen-band .vorzeile.zweite{font-size:18px;white-space:normal}}
+.zahlen-band + .quellen{margin-top:14px}
+.aufatmen .licht-knopf{margin-top:clamp(30px,4vw,48px);font-stretch:normal;text-transform:none;font-size:20px;min-height:58px;padding:14px 34px;box-shadow:0 0 28px rgba(255,150,70,.35)}
+.aufatmen.blau::before{content:"";position:absolute;inset:0;z-index:-1;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='k'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23k)'/%3E%3C/svg%3E"),radial-gradient(ellipse at 50% 40%,#3A5871 0%,#263D50 75%);opacity:0;transition:opacity 5s ease-in-out .4s}
+.aufatmen.blau.an::before{opacity:1}
+@media(prefers-reduced-motion:reduce){.aufatmen.blau::before{transition:none}}
+@media(max-width:600px){.aufatmen .vorzeile{font-size:20px}}
+.aufschrei .vorzeile{display:block;white-space:nowrap;color:#fff;text-shadow:none;font-size:min(42px,2.7vw)}
+@media(max-width:600px){.aufschrei .vorzeile{white-space:normal;font-size:22px}}
+.aufschrei .flacker{text-shadow:0 0 4px #FFB38A,0 0 14px #FF7A3D,0 0 32px rgba(255,106,40,.6);animation:neon 12s linear infinite}
+@keyframes neon{
+  0%,62%,62.8%,63.6%,100%{opacity:1}
+  62.4%{opacity:.6}
+  63.2%{opacity:.75}}
+@media(prefers-reduced-motion:reduce){.aufschrei .flacker{animation:none}}
+@media(max-width:600px){.aufschrei .flacker{font-size:1.12em;white-space:normal}}
+.fotokarte.oben{display:block;min-height:0;padding:0;overflow:visible;background:none}
+.fotokarte.oben img{position:static;display:block;width:100%;aspect-ratio:1376/768;object-fit:cover;border-radius:20px}
+.fotokarte.oben .textkarte p{font-size:16.5px!important;line-height:1.6;text-align:justify!important;text-align-last:left!important;hyphens:auto}
+.fotokarte.oben .textkarte p:last-child{margin-bottom:0}
+.fotokarte.oben .textkarte{width:min(760px,92%);margin:-70px auto 0;box-shadow:0 10px 30px rgba(38,61,80,.14);text-align:left}
+.fotokarte.oben .textkarte h2{text-align:center}
+.fotokarte.oben .textkarte .dach{text-align:center}
+.fuelle{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;margin:clamp(40px,6vw,80px) 0}
+@media(max-width:820px){.fuelle{grid-template-columns:1fr}}
+.fuelle-text p{font-size:clamp(17px,1.6vw,19px);line-height:1.7;text-align:justify;hyphens:auto}
+.fuelle-bild{aspect-ratio:4/3;border-radius:20px;background:var(--salbei-hell);border:3px dashed var(--grau);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--grau);font-weight:700;padding:20px}
+.fuelle-bild img{width:100%;height:100%;object-fit:cover;border-radius:18px}
+.fotokarte.drittes{margin:clamp(44px,6vw,80px) 0 clamp(28px,4vw,44px)}
+.fotokarte.drittes img{aspect-ratio:1376/706;object-position:50% 25%}
+.fotokarte.drittes .textkarte.aufruf{padding:26px 30px 28px;max-width:none;text-align:center}
+.fotokarte.drittes .textkarte.aufruf h2{font-size:7.2cqw;margin-bottom:12px}
+.fotokarte.drittes .textkarte.aufruf p{text-align:justify;text-align-last:center;margin-bottom:0}
+@media(max-width:600px){.fotokarte.drittes .textkarte.aufruf h2{font-size:27px;white-space:normal;text-align:center;text-align-last:center}.fotokarte.drittes .textkarte.aufruf p{text-align:center}.fotokarte.drittes .textkarte.aufruf h2 br{display:inline}}
+.fotokarte.viertes{margin:clamp(20px,3vw,40px) 0 clamp(40px,5vw,64px)}
+.drehbuch-karte{text-align:center}
+.drehbuch-karte p{text-align:justify;text-align-last:left;margin:12px 0 0}
+.fotokarte.drittes .textkarte.aufruf p{text-align:justify!important;text-align-last:left!important}
+@media(max-width:600px){.fotokarte.drittes .textkarte.aufruf p,.drehbuch-karte p{text-align:left!important;hyphens:auto}}
+.drehbuch-karte h2{font-family:var(--kopf);font-stretch:72%;font-weight:800;text-transform:uppercase;font-size:clamp(24px,2.7vw,34px)!important;line-height:1.08;color:var(--tiefblau);margin:4px 0}
+.drehbuch-karte h2 .hervor{color:var(--orange-knopf)}
+.fotokarte.fuenftes{margin:0 0 clamp(48px,6vw,80px)}
+.fotokarte.zweites{margin-top:clamp(44px,6vw,80px)}
+.fotokarte.zweites img{object-position:50% 58%}
+.fotokarte.zweites .textkarte p:last-child{margin-bottom:0}
+.eutb{margin:18px 0 26px;max-width:860px}
+.eutb p{text-align:justify;hyphens:auto}
+.frage{background:var(--tiefblau);color:var(--natur);padding-block:clamp(70px,9vw,130px)}
+.frage-innen{max-width:860px}
+.frage p,.frage h2{margin:0 0 18px}
+.frage-alltag{font-size:clamp(22px,2.6vw,30px);line-height:1.35}
+.frage-bruch{font-size:clamp(22px,2.6vw,30px);line-height:1.35;color:var(--orange);font-weight:700;margin-bottom:30px!important}
+.frage-bruder{font-size:clamp(20px,2.2vw,26px);line-height:1.4;font-style:italic;color:#fff;border-left:5px solid var(--orange);padding-left:20px;margin:-14px 0 40px!important}
+.frage-bruder span{display:block;font-style:normal;font-size:15px;color:var(--salbei-hell);margin-top:6px}
+.frage-text{font-size:clamp(18px,1.8vw,21px);line-height:1.55;color:var(--salbei-hell)}
+.frage-kern{font-size:clamp(30px,4vw,50px);line-height:1.08;color:#fff;margin:40px 0 28px!important}
+.neon-frage{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='k'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23k)'/%3E%3C/svg%3E"),radial-gradient(ellipse at 50% 40%,#3A5871 0%,#263D50 75%);text-align:center}
+.neon-frage .frage-innen{max-width:900px}
+.neon-frage .frage-alltag{color:#fff}
+.neon-frage .frage-bruder{border:0;padding:0;margin:0 0 22px!important;color:#FFE9C8}
+.neon-frage .frage-text{color:#fff;max-width:640px;margin-left:auto!important;margin-right:auto!important}
+.neon-frage .frage-kern{font-family:var(--kopf);font-stretch:72%;font-weight:800;text-transform:uppercase;margin:56px 0 40px!important;line-height:1}
+.neon-frage .frage-kern .vorzeile{display:block;color:#fff;font-size:clamp(20px,2.4vw,34px);letter-spacing:.02em;margin-bottom:.3em}
+.neon-frage .licht{display:block;color:#FFF6E6;text-shadow:0 0 6px #FFE2B8,0 0 22px rgba(255,190,110,.7),0 0 60px rgba(255,150,70,.45)}
+.neon-frage .frage-kern .licht{font-size:clamp(40px,6.8vw,104px);text-wrap:balance}
+.neon-frage .frage-innen{max-width:1120px}
+.neon-frage .frage-text{font-size:clamp(16px,1.5vw,20px);line-height:1.45;max-width:none!important;margin-bottom:4px!important;text-wrap:balance}
+.neon-frage .frage-sie{font-size:clamp(170px,34vw,440px);line-height:.85;text-transform:uppercase;margin:48px 0 10px!important}
+.neon-frage .frage-sie .es-braucht{display:block;color:#fff;font-size:clamp(22px,2.6vw,38px);letter-spacing:.02em;line-height:1;margin-bottom:.2em}
+.neon-frage .licht.an{animation:aufgehen 3.2s ease-out both,atmen 7s ease-in-out 3.2s infinite}
+@media(prefers-reduced-motion:reduce){.neon-frage .licht.an{animation:none}}
+@media(max-width:600px){.neon-frage .frage-sie{font-size:52vw}}
+.neon-frage .licht-knopf{margin-top:clamp(24px,3vw,40px);font-stretch:normal;text-transform:none;font-size:20px;min-height:58px;padding:14px 34px;box-shadow:0 0 28px rgba(255,150,70,.35)}
+.frage-sie{font-family:var(--kopf);font-stretch:72%;font-weight:800;font-size:clamp(90px,14vw,180px);line-height:.9;color:var(--orange);margin-top:44px!important}
+.leitgedanke{background:var(--tiefblau);color:var(--natur);text-align:center;padding-block:clamp(64px,8vw,110px)}
+.leitgedanke p{margin-left:auto;margin-right:auto;max-width:34em}
+.erzaehlung p{font-size:clamp(20px,2.2vw,24px);margin-bottom:8px}
+.erzaehlung .einladung{font-family:var(--kopf);font-stretch:72%;font-weight:800;text-transform:uppercase;font-size:clamp(28px,3.4vw,40px);line-height:1.05;color:var(--orange);margin-top:26px}
+.motto-kopf{font-size:14px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--salbei-hell);margin:64px auto 16px}
+.motto{font-size:clamp(20px,2.4vw,27px);line-height:1.5;margin-bottom:12px}
+.motto-quelle{font-size:15px;color:var(--salbei-hell)}
+.aemr{background-color:#1B1C1A;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='k'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23k)'/%3E%3C/svg%3E"),radial-gradient(ellipse at 50% 40%,#2A2B28 0%,#141513 80%);color:#fff}
+.aemr .motto-kopf{margin:0 auto 22px;color:#fff;font-family:var(--kopf);font-stretch:72%;font-weight:800;font-size:clamp(18px,2vw,28px);letter-spacing:.03em}
+.aemr .motto{max-width:1040px!important;margin-bottom:22px}
+.aemr .motto .licht{display:block;font-family:var(--kopf);font-stretch:72%;font-weight:800;text-transform:uppercase;font-size:clamp(28px,3.7vw,56px);line-height:1.08;text-wrap:balance;color:#FFF6E6;text-shadow:0 0 6px #FFE2B8,0 0 22px rgba(255,190,110,.7),0 0 60px rgba(255,150,70,.45)}
+.aemr .motto .licht.an{animation:aufgehen 3.2s ease-out both,atmen 7s ease-in-out 3.2s infinite}
+@media(prefers-reduced-motion:reduce){.aemr .motto .licht.an{animation:none}}
+.aemr .motto-quelle{color:#fff;font-size:16px;margin-bottom:0}
+.aemr .erzaehlung{margin-top:clamp(56px,7vw,90px)}
+.aemr .erzaehlung p{color:var(--natur)}
+.aemr .erzaehlung .einladung{color:var(--orange)}
+.rollengeber-erklaert{margin-top:14px;padding:12px 16px;border-left:5px solid var(--orange);background:var(--hell);font-size:17px}
+.dranbleiben{margin-top:26px;background:#fff;border:1px solid var(--linie);border-left:6px solid var(--orange);border-radius:14px;padding:22px 24px}
+.dranbleiben h3{color:var(--tiefblau)}
+.dranbleiben p{margin:0 0 8px}
+.zeichen-beispiel{margin:22px 0 18px}.zeichen-beispiel .zeichen-bild{display:block;width:100%;height:auto}.zeichen-beispiel figcaption{font-size:14px;color:#5F5C55;margin-top:8px;line-height:1.45}
+.abspann{margin-top:30px;background:#141513;color:#E9E4DA;border-radius:16px;padding:clamp(36px,6vw,72px) 20px;text-align:center}
+.abspann-kopf{font-family:var(--kopf);font-stretch:72%;font-weight:800;text-transform:uppercase;font-size:clamp(34px,5vw,60px);line-height:1;color:var(--orange);margin:0 0 30px}
+.abspann dl{margin:0 auto;max-width:560px}
+.abspann dt{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#A8A196;margin-top:22px}
+.abspann dd{margin:6px 0 0;font-family:var(--kopf);font-stretch:72%;font-weight:800;text-transform:uppercase;font-size:clamp(22px,2.8vw,32px);line-height:1.1;color:#fff;display:flex;flex-direction:column;align-items:center;gap:10px}
+.abspann-logo{height:46px;width:auto;background:#fff;border-radius:6px;padding:4px 8px}
+.abspann-logo-voll{padding:0;height:42px}
+.abspann-satz{font-family:inherit;font-stretch:100%;text-transform:none;font-weight:400;font-size:17px;line-height:1.5;color:#E9E4DA;max-width:440px}
+.zahlen-bezug{text-align:center;font-size:17px;font-weight:700;color:var(--tiefblau);margin:14px auto 0}
+@media(min-width:760px){.zahlen-bezug{white-space:nowrap}}
+.kasse-bruecke{text-align:center;margin:-2px auto 18px;max-width:36em;font-size:17px}
+.abspann-frei{color:var(--orange);text-decoration:none;border:3px dashed var(--orange);border-radius:10px;padding:6px 18px}
+.abspann-hinweis{font-family:inherit;font-stretch:100%;text-transform:none;font-weight:700;font-size:16px;color:#E9E4DA;text-decoration:underline;text-underline-offset:4px}
+.abspann-frei:hover{background:rgba(231,108,53,.12)}
+.partner{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+@media(max-width:900px){.partner{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.partnerkarte{display:flex;flex-direction:column;gap:4px;min-height:150px;justify-content:center;background:#fff;border:1px solid var(--linie);border-radius:14px;padding:22px;text-decoration:none;color:var(--anthrazit)}
+.partnerkarte b{font-family:var(--kopf);font-stretch:72%;font-weight:800;text-transform:uppercase;font-size:28px;line-height:1;color:var(--tiefblau)}
+.partnerkarte span{font-size:16px;color:var(--grau)}
+.partnerkarte small{font-size:14px;font-weight:700;color:var(--orange-text);margin-top:6px}
+.partnerkarte.frei{background:transparent;border:3px dashed var(--orange)}
+.partnerkarte.frei b{color:var(--orange-knopf)}
+.partnerkarte.frei:hover{background:#fff}
+.partnerkarte{justify-content:flex-start}
+.partnerlogo{height:56px;width:auto;max-width:100%;object-fit:contain;align-self:flex-start;margin-bottom:12px}
+.partnerkarte .logoplatz{display:flex;align-items:center;justify-content:center;height:56px;width:140px;max-width:100%;border:2px dashed var(--orange);border-radius:10px;font-size:13px;font-weight:700;color:var(--orange-text);margin-bottom:12px;background:rgba(255,255,255,.5)}
+.mitschreiben{text-align:center;margin-top:44px}
+.mitschreiben .gross{font-size:clamp(30px,4vw,46px);color:var(--tiefblau);margin-bottom:18px}
+.mitschreiben .klein{margin-top:12px}
+.weissband{background:#fff}
+.weissband .schirm{padding:0;background:#fff}
+.eng{container-type:inline-size}
+.rollen-satz{font-family:var(--kopf);font-stretch:72%;font-weight:800;text-transform:uppercase;font-size:clamp(26px,3vw,38px);line-height:1.05;color:var(--tiefblau);margin:6px 0 22px}
+.rollen-satz span{color:var(--orange-knopf)}
+h2.einzeilig{font-size:min(9cqw,60px);white-space:nowrap}
+@media(max-width:600px){h2.einzeilig{font-size:36px;white-space:normal}}
+#was .zwei > div:last-child > p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+@media(max-width:600px){h2 .linie{display:inline;text-decoration:underline;text-decoration-color:var(--tiefblau);text-decoration-thickness:.09em;text-underline-offset:.12em}h2 .linie svg{display:none}}
+.fotokarte{position:relative;border-radius:20px;overflow:hidden;min-height:min(56vw,640px);display:flex;justify-content:flex-end;align-items:flex-end;padding:28px;background:var(--salbei-hell)}
+.fotokarte img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.textkarte{position:relative;width:min(540px,100%);background:#fff;border-radius:14px;padding:24px 28px}
+.textkarte .dach{font-weight:700;font-size:14px;color:var(--orange-text);margin:0 0 6px}
+.textkarte h2{font-family:var(--kopf);font-stretch:72%;font-weight:800;text-transform:uppercase;font-size:34px;line-height:1;margin:0 0 12px;color:var(--tiefblau)}
+.textkarte p{font-size:16.5px;line-height:1.6;margin-bottom:10px;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+mark{hyphens:manual;-webkit-hyphens:manual}
+.textkarte .knoepfe{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:16px}
+.aufruf{text-align:center;padding-block:clamp(36px,5vw,64px) 8px;container-type:inline-size;max-width:980px;margin:0 auto}
+.aufruf h2{font-size:7.6cqw;white-space:nowrap;text-align:center;color:var(--tiefblau);margin-bottom:14px}
+@media(max-width:600px){.aufruf h2{font-size:30px;white-space:normal;text-align:left;text-align-last:left}.aufruf h2 br{display:none}}
+.aufruf .hervor{color:var(--orange-knopf)}
+.aufruf p{font-size:clamp(19px,2vw,22px);max-width:none;margin:0 0 22px;text-align:justify;text-align-last:left;hyphens:auto;-webkit-hyphens:auto}
+.bildzeile{font-size:13px;color:var(--grau);margin:8px 0 0;text-align:right}
+@media(max-width:820px){.fotokarte{display:block;min-height:0;padding:0;overflow:visible}.fotokarte img{position:static;aspect-ratio:4/3;border-radius:20px 20px 0 0}.textkarte{width:auto;margin:-48px 12px 0;padding:22px 20px;box-shadow:0 2px 0 var(--linie)}}
+
+/* Zahlen */
+.zahlen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding-block:56px 0}
+@media(max-width:700px){.zahlen{grid-template-columns:1fr}}
+@media(max-width:480px){.zahlen{grid-template-columns:1fr}}
+.zk{border-radius:16px;padding:24px 22px 22px;color:#fff}
+.zk.blau{background:var(--tiefblau)}
+.zk.orange{background:var(--orange-knopf)}
+.zk.gruen{background:#4F6B58}
+.zk.dunkel{background:var(--anthrazit)}
+.zk.dunkel .zahl{color:var(--warmgelb)}
+.zahl{font-family:var(--kopf);font-stretch:72%;font-weight:800;font-size:clamp(42px,4.6vw,60px);line-height:1;color:#fff;white-space:nowrap}
+.zk p{font-size:15px;line-height:1.45;margin:10px 0 0;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.zk .textlink{display:inline-block;margin-top:12px;color:#fff}
+.zahlen-satz{text-align:center;font-size:min(18px,1.5vw);margin:22px auto 0;max-width:none;white-space:nowrap}
+@media(max-width:900px){.zahlen-satz{font-size:17px;white-space:normal}}
+.quellen{text-align:center;font-size:13.5px;color:var(--grau);margin:10px 0 0}
+
+/* Abschnitte */
+.abschnitt{padding-block:clamp(56px,7vw,96px)}
+.zwei{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:820px){.zwei{grid-template-columns:1fr}}
+.paragrafkarte{border-radius:20px;background:var(--tiefblau);aspect-ratio:1/1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px}
+.paragrafkarte .p{font-family:var(--kopf);font-stretch:72%;font-weight:800;font-size:clamp(120px,18vw,220px);line-height:.85;color:var(--orange)}
+.paragrafkarte .p small{font-size:.4em;vertical-align:.9em}
+.paragrafkarte b{font-family:var(--kopf);font-stretch:72%;text-transform:uppercase;font-size:26px;color:#fff;margin-top:14px}
+.paragrafkarte span{font-size:16px;color:var(--natur)}
+@media(max-width:820px){.paragrafkarte{aspect-ratio:auto;padding:36px 20px}}
+.paragrafkarte{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='k'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23k)'/%3E%3C/svg%3E"),radial-gradient(ellipse at 50% 40%,#3A5871 0%,#263D50 75%)}
+.paragrafkarte .p{color:#FFF6E6;text-shadow:0 0 6px #FFE2B8,0 0 22px rgba(255,190,110,.7),0 0 60px rgba(255,150,70,.45)}
+.paragrafkarte b{color:#fff;letter-spacing:.04em}
+.paragrafkarte span{color:#fff;font-family:var(--kopf);font-stretch:72%;font-weight:700;text-transform:uppercase;font-size:19px;letter-spacing:.02em;line-height:1.25;margin-top:6px}
+.paragrafkarte.an .p{animation:aufgehen 3.2s ease-out both,atmen 7s ease-in-out 3.2s infinite}
+@media(prefers-reduced-motion:reduce){.paragrafkarte.an .p{animation:none}}
+details{border-top:1px solid var(--linie);padding:12px 0}
+.gesetz-verweis{margin-top:18px}
+.paragrafkarte.band{width:100vw;margin-left:calc(50% - 50vw);border-radius:0;aspect-ratio:auto;padding:clamp(56px,8vw,110px) 20px}
+.paragrafkarte.band span{font-size:clamp(20px,2.4vw,34px);margin-top:10px}
+.paragrafkarte.band b{font-size:clamp(24px,2.6vw,36px)}
+.fotokarte.sechstes{margin-top:clamp(48px,6vw,80px)}
+.regie-band{margin-top:clamp(40px,5vw,64px);margin-bottom:clamp(40px,5vw,64px)}
+.fotokarte.siebtes{margin:0}
+@media(max-width:820px){.fotokarte.oben .textkarte{margin-top:-28px}.fotokarte.siebtes img{aspect-ratio:4/3;object-position:50% 30%}}
+.regie-band span{margin:0 0 .3em}
+.paragrafkarte .p.regie-licht{font-size:clamp(40px,7vw,108px);line-height:1;margin:0;text-wrap:balance;text-transform:uppercase}
+@media(max-width:600px){.zitat{text-align:left!important}}
+.paragrafkarte .band-link{margin-top:18px;color:#fff;font-weight:700;font-size:16px;text-underline-offset:4px}
+.paragrafkarte .band-link::after{content:" \2192"}
+.marke{white-space:nowrap}
+@media(max-width:760px){.leiste .innen{flex-wrap:wrap;gap:4px 10px;padding-top:8px;padding-bottom:8px}.marke{font-size:19px!important}.leiste .knopf{white-space:nowrap;padding-left:14px;padding-right:14px;font-size:15px;min-height:40px}.leiste nav{display:flex!important;order:3;width:100%;gap:18px!important;padding-bottom:2px}.leiste nav a{font-size:14px}}
+@media(max-width:420px){.marke{font-size:16px!important;gap:6px}.marke::before{width:10px;height:10px}.leiste .knopf{font-size:13px;padding-left:10px;padding-right:10px;min-height:38px}}
+.gesetz-verweis a{font-weight:700;color:var(--tiefblau)}
+.gesetz-verweis a::after{content:" \2192"}
+body.nur-reiter > section:not(.reiter-aktiv){display:none}
+.gesetze-seite{min-height:80vh}
+.gesetze-seite .innen{max-width:860px}
+.gesetze-seite .zurueck{display:inline-block;font-weight:700;color:var(--tiefblau);text-decoration:none;margin-bottom:24px}
+.gesetze-intro{font-size:18px;max-width:680px}
+.gesetz{background:#fff;border-radius:18px;padding:clamp(20px,3vw,32px);margin:22px 0;box-shadow:0 8px 24px rgba(38,61,80,.08)}
+.gesetz h3{margin:0 0 6px;font-size:22px;line-height:1.25}
+.gesetz h3 span{display:inline-block;background:var(--tiefblau);color:#fff;border-radius:8px;padding:2px 10px;margin-right:10px;font-size:.85em}
+.gesetz .worum{color:var(--grau);margin:0 0 14px}
+.gesetz blockquote{margin:0 0 14px;padding:12px 0 12px 18px;border-left:5px solid var(--orange);font-size:17px;line-height:1.6}
+.gesetz blockquote b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--orange-text);margin-bottom:4px}
+.gesetz .original{font-weight:700;color:var(--tiefblau)}
+.gesetze-stand{font-size:14px;color:var(--grau);margin:26px 0 22px}
+details:last-of-type{border-bottom:1px solid var(--linie)}
+summary{cursor:pointer;font-weight:700}
+details p{font-size:16px;color:var(--grau);margin:10px 0 4px}
+
+/* Ablauf */
+.hellband{background:var(--hell)}
+#was{padding-bottom:0}
+.ablauf-direkt{padding-top:clamp(40px,5vw,64px)}
+.ablauf-direkt .schritte{margin-top:0}
+.schritte{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin:28px 0 26px}
+.schritt{background:#fff;border-radius:14px;padding:22px 22px 20px;border:1px solid var(--linie)}
+.schritt .nr{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--orange);color:#fff;font-family:var(--kopf);font-weight:800;font-size:20px;margin-bottom:12px}
+.schritt p{font-size:16px;margin:0;text-align:left;hyphens:auto;-webkit-hyphens:auto}
+@media(min-width:1100px){.schritte{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}}
+.start-schritt{background:var(--orange-knopf);border-color:var(--orange-knopf);color:#fff}
+.start-schritt .nr{background:#fff;color:var(--orange-knopf)}
+.blau-schritt{background:var(--tiefblau);border-color:var(--tiefblau);color:#fff}
+.blau-schritt h3{color:#fff}
+.blau-schritt .nr{background:var(--orange)}
+a.start-schritt{display:flex;flex-direction:column;text-decoration:none;color:#fff;transition:transform .2s ease,box-shadow .2s ease}
+.start-schritt h3{color:#fff}
+a.start-schritt p{flex:1}
+a.start-schritt:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(194,82,28,.35)}
+.schritt-knopf{display:inline-block;align-self:flex-start;margin-top:16px;background:#fff;color:var(--orange-knopf);font-weight:700;font-size:14px;border-radius:999px;padding:8px 14px;white-space:nowrap}
+.schritt-knopf::after{content:" \2192"}
+@media(prefers-reduced-motion:reduce){a.start-schritt{transition:none}a.start-schritt:hover{transform:none}}
+.weg-einleitung{font-size:20px;max-width:none;white-space:nowrap}
+@media(max-width:760px){.weg-einleitung{white-space:normal;font-size:18px}}
+.zitat{font-family:var(--kopf);font-weight:700;font-size:clamp(21px,2.4vw,26px);line-height:1.3;border-left:6px solid var(--orange);padding-left:18px;margin:34px 0 0;max-width:none;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.zitat span.name{font-family:var(--kopf);font-weight:800;font-size:18px;color:var(--anthrazit);margin-top:14px}
+.zitat span{display:block;font-family:var(--schrift);font-weight:400;font-size:16px;color:var(--grau);margin-top:8px}
+
+/* Rollengeber */
+.oliver{border-radius:20px;overflow:hidden;aspect-ratio:4/5;max-width:none;background:var(--salbei-hell)}
+.oliver img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.schirm{display:flex;align-items:center;gap:16px;background:#fff;border-radius:12px;padding:12px 16px;margin:18px 0 22px;max-width:30em}
+.schirm img{height:84px;width:auto}
+.schirm span{font-size:17px;line-height:1.35;color:var(--grau)}
+.oliver-karte .textkarte{text-align:center}
+.oliver-karte .textkarte h2{font-size:clamp(30px,3.4vw,44px);margin:0 0 8px}
+.fotokarte.oben.oliver-karte .textkarte p{text-align:center!important;text-align-last:center!important}
+.fotokarte.oben.oliver-karte .textkarte p.rollen-satz{font-size:clamp(24px,2.6vw,34px)!important;line-height:1.05;margin:4px 0 16px}
+.oliver-karte .schirm{margin:18px auto 0;justify-content:center;text-align:left;width:max-content;max-width:100%}
+.oliver-karte .schirm span{white-space:nowrap}
+@media(max-width:600px){.oliver-karte .schirm{flex-direction:column;gap:8px;text-align:center;width:auto}.oliver-karte .schirm img{height:64px}}
+.oliver-karte{margin:0}
+.stuehle-karte{margin:0 0 clamp(36px,4vw,56px)}
+.stuehle-karte .textkarte{text-align:center}
+.stuehle-karte .textkarte h2{font-size:clamp(30px,3.4vw,44px);margin:0 0 8px}
+.fotokarte.oben.stuehle-karte .textkarte p{text-align:center!important;text-align-last:center!important}
+.stuehle-karte .textkarte h2{font-size:clamp(34px,4vw,54px)!important;margin-bottom:14px!important}
+.stuehle-karte .textkarte h3{margin:22px 0 10px;text-align:center}
+.stuehle-karte .haken{display:inline-block;text-align:left;margin:0 auto;font-size:16.5px}
+.fotokarte.oben.oliver-karte .schirm img{aspect-ratio:auto!important;object-fit:contain;border-radius:0;height:84px;width:auto;max-width:100%}
+@media(max-width:600px){.fotokarte.oben.oliver-karte .schirm img{height:60px}}
+.kasse-vorteile{max-width:640px;margin:0 auto 34px;color:var(--natur)}
+.kasse-vorteile h3{color:#fff;margin:0 0 12px}
+.kasse-vorteile .haken{margin:0}
+@media(max-width:820px){.oliver-karte img{aspect-ratio:4/3;object-position:50% 25%}}
+.oliver-mehr{max-width:760px;margin:clamp(40px,5vw,60px) auto 0}
+.oliver-mehr .knopf{margin-top:8px}
+.haken{list-style:none;padding:0;margin:0 0 22px}
+.haken li{position:relative;padding-left:30px;margin-bottom:8px}
+.haken li::before{content:"";position:absolute;left:4px;top:.45em;width:12px;height:7px;border-left:3px solid var(--orange);border-bottom:3px solid var(--orange);transform:rotate(-45deg)}
+
+/* Kasse */
+.kasse-band{border-radius:0;margin:0;padding-block:clamp(56px,7vw,92px);background-color:#1B1C1A;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='k'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23k)'/%3E%3C/svg%3E"),radial-gradient(ellipse at 50% 40%,#2A2B28 0%,#141513 80%)}
+.kasse-band h2{color:var(--orange);text-align:center}
+.kasse-band .unter{color:var(--natur);text-align:center;font-size:20px;margin:-6px auto 30px;max-width:none;white-space:nowrap}
+@media(max-width:760px){.kasse-band .unter{white-space:normal;font-size:18px}}
+.kasse{background:#fff;border-radius:16px;max-width:880px;margin:0 auto;padding:clamp(22px,3.5vw,40px)}
+.kasse h3{font-stretch:72%;text-transform:uppercase;font-size:26px;text-align:center;color:var(--tiefblau);margin-bottom:22px}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-bottom:26px}
+.tabs span{display:flex;align-items:center;justify-content:center;min-height:44px;padding:4px 18px 4px 22px;background:var(--salbei-hell);color:var(--anthrazit);font-family:var(--kopf);font-weight:800;font-size:15px;text-transform:uppercase;letter-spacing:.03em;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%,12px 50%)}
+.tabs span:first-child{clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%);border-radius:6px 0 0 6px}
+.tabs span.fertig{background:var(--orange-zart)}
+.tabs span.jetzt{background:var(--tiefblau);color:#fff}
+@media(max-width:600px){.tabs span{font-size:12px;font-stretch:72%;letter-spacing:0;padding:4px 6px 4px 14px}.tabs span:first-child{padding-left:6px}}
+.wahl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:8px 0 16px}
+.wahl button{min-height:64px;border-radius:10px;border:2px solid var(--linie);background:var(--hell);font-family:var(--kopf);font-stretch:72%;font-weight:800;font-size:24px;color:var(--anthrazit);cursor:pointer}
+.wahl button[aria-pressed=true]{background:var(--orange-knopf);border-color:var(--orange-knopf);color:#fff}
+@media(max-width:1000px){.wahl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.wahl{grid-template-columns:1fr}.wahl button{font-size:22px;min-height:54px}}
+.wahl button{font-size:clamp(18px,1.9vw,24px);padding:0 6px}
+.summe{background:var(--natur);border-radius:10px;padding:14px 18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.summe b{font-family:var(--kopf);font-stretch:72%;font-size:32px;color:var(--tiefblau)}
+.felder{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}
+.felder .voll{grid-column:1/-1}
+@media(max-width:600px){.felder{grid-template-columns:1fr}}
+label,.label{display:block;font-size:16px;font-weight:700;margin-bottom:5px}
+.kasse .label.sie-entscheiden{font-family:var(--kopf);font-weight:800;font-stretch:72%;text-transform:uppercase;font-size:26px;line-height:1.15;text-align:center;color:var(--tiefblau);margin:6px 0 14px}
+input[type=text],input[type=email],input[type=tel],textarea{width:100%;font:inherit;font-size:17px;min-height:52px;padding:10px 12px;border:2px solid #8f877a;border-radius:8px;background:var(--hell);color:var(--anthrazit)}
+textarea{min-height:96px;resize:vertical}
+.zahlarten{display:grid;gap:12px}
+.zahlart{display:flex;align-items:center;gap:14px;border:2px solid var(--linie);border-radius:12px;padding:14px 16px;cursor:pointer;background:var(--hell)}
+.zahlart:has(input:checked){border-color:var(--tiefblau);background:#fff}
+.zahlart input{width:22px;height:22px;accent-color:var(--tiefblau);flex:none}
+.zahlart b{display:block;font-size:17px}
+.zahlart small{display:block;font-size:14.5px;color:var(--grau)}
+.zahlart .marken{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.zahlart .marken span{font-family:var(--kopf);font-weight:800;font-size:13px;border:1px solid var(--linie);border-radius:5px;padding:3px 7px;background:#fff;color:var(--tiefblau)}
+.weiter{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:24px}
+.fehler{color:#9c1c00;font-weight:700;min-height:1.4em;margin:10px 0 0}
+.danke pre{white-space:pre-wrap;font-family:var(--schrift);font-size:15.5px;background:var(--natur);border-radius:10px;padding:14px;max-height:300px;overflow:auto}
+.hinweis{background:var(--orange-zart);border-radius:10px;padding:12px 16px;font-size:16px}
+
+/* Kontakt */
+.karten{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.karte{background:#fff;border-radius:16px;padding:28px;border:1px solid var(--linie)}
+.karte .knopf{margin-top:8px}
+.marcokarte{background:var(--orange-knopf);border-color:var(--orange-knopf);color:#fff}
+.marcokarte h3{color:#fff;font-size:28px;font-stretch:72%;text-transform:uppercase}
+.marcokarte a{color:#fff}
+.marcozeile{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap}
+.marcofoto{width:160px;height:160px;border-radius:50%;border:5px solid #fff;background:#fff;flex:none}
+@media(min-width:600px){.marcokarte p{white-space:nowrap}}
+.infokarte label{margin-top:10px}
+.wegwahl{display:flex;gap:20px;flex-wrap:wrap}
+.wegwahl label{display:flex;align-items:center;gap:8px;font-weight:400;margin:0}
+.wegwahl input{width:20px;height:20px;accent-color:var(--tiefblau)}
+footer{border-top:1px solid var(--linie);padding-block:30px 44px;font-size:15px;color:var(--grau)}
+footer p{max-width:60em}
+
+/* Texte bearbeiten */
+.werkzeug{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end;max-width:calc(100vw - 32px)}
+.werkzeug button{font:inherit;font-size:16px;font-weight:700;min-height:46px;padding:8px 16px;border:2px solid var(--anthrazit);border-radius:8px;background:var(--hell);color:var(--anthrazit);cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+.werkzeug button.haupt{background:var(--tiefblau);border-color:var(--tiefblau);color:var(--natur)}
+.werkzeug .meldung{background:var(--hell);border:1px solid var(--linie);border-radius:8px;padding:8px 12px;font-size:15px}
+body.bearbeiten [data-k]{outline:2px dashed var(--orange);outline-offset:4px;cursor:text}
+body.bearbeiten [data-k]:focus{outline:3px solid var(--tiefblau)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.werkzeug{display:none!important}
+.hinweis.bestaetigt{background:#E3EFE6;border-left:5px solid #3E7B52;color:var(--tiefblau);margin-top:16px}
+.ganz{hyphens:manual;-webkit-hyphens:manual;white-space:nowrap}
+
+/* Handy: flüssig scrollen (07.12.2026); Blocksatz bleibt, Handy trennt deutsch */
+@media(max-width:820px){
+  .aufatmen.an .licht,.neon-frage .licht.an,.paragrafkarte.an .p{animation:aufgehen 2s ease-out both!important}
+  .aufschrei .flacker{animation:none}
+}
+
+/* Schirmherren nebeneinander (10.12.) */
+.schirm-kopf{text-align:center;max-width:820px;margin:0 auto clamp(26px,3vw,40px)}
+.schirm-kopf h2{font-size:clamp(34px,4vw,54px);margin:0 0 10px}
+.schirm-kopf .rollen-satz{font-size:clamp(22px,2.4vw,32px);margin:0}
+.schirm-paar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);align-items:stretch}
+.schirm-person{margin:0;display:flex;flex-direction:column}
+.schirm-foto{border-radius:20px;overflow:hidden;aspect-ratio:1/1;background:var(--salbei-hell)}
+.schirm-foto img{display:block;width:100%;height:100%;object-fit:cover}
+.schirm-text{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;background:#fff;border-radius:14px;width:88%;margin:-64px auto 0;padding:22px 24px 24px;box-shadow:0 10px 30px rgba(38,61,80,.14)}
+.schirm-rolle{display:inline-block;background:var(--orange-knopf);color:#fff;font-family:var(--kopf);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:5px 14px;margin:-38px 0 14px}
+.schirm-text h3{font-family:var(--kopf);font-weight:800;font-size:clamp(26px,2.6vw,34px);color:var(--tiefblau);margin:0 0 4px}
+.schirm-gebiet{font-family:var(--kopf);font-stretch:72%;font-weight:800;text-transform:uppercase;font-size:18px;letter-spacing:.04em;color:var(--orange-knopf);margin:0 0 14px}
+.schirm-text>p:not(.schirm-rolle):not(.schirm-gebiet){font-size:16.5px;line-height:1.6;margin:0 0 18px;max-width:30em}
+.schirm-logo{margin-top:auto;display:flex;align-items:center;gap:14px;border-top:1px solid var(--linie);padding-top:16px;width:100%;justify-content:center;text-decoration:none;color:var(--grau)}
+.schirm-logo img{height:52px;width:auto;max-width:55%;object-fit:contain}
+.schirm-logo span{font-size:15px;line-height:1.35;text-align:left}
+a.schirm-logo:hover span{color:var(--orange-knopf)}
+@media(max-width:760px){.schirm-paar{grid-template-columns:1fr;max-width:480px;margin:0 auto}.schirm-text{width:92%}}
+</style>
+</head>
+<body>
+
+<header class="leiste">
+  <div class="innen">
+    <a class="marke" href="#">Nova|LI Budget-Lotse</a>
+    <nav aria-label="Seitenbereiche">
+      <a href="#gesetze">Gesetze</a>
+      <a href="#kontakt">Kontakt</a>
+      <a href="#impressum">Impressum</a>
+      <a href="#datenschutz">Datenschutz</a>
+    </nav>
+    <a class="knopf" href="#mitmachen">Rollengeber werden</a>
+  </div>
+</header>
+
+<!-- START -->
+<section class="start">
+  <div class="innen">
+    <h1 class="gross">Mittendrin <span class="linie">im Leben.<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 13 C 60 5, 140 4, 297 9" fill="none" stroke="#263D50" stroke-width="7" stroke-linecap="round"/></svg></span></h1>
+    <figure style="margin:0">
+      <div class="fotokarte oben">
+        <img src="bilder/toilette.jpg" alt="Schwarz-weiß: eine leere, kahle Toilettenkabine. Auf dem Halter an der Wand hängt nur noch eine Papprolle mit dem letzten Blatt Toilettenpapier.">
+        <div class="textkarte">
+          <p><mark class="problem">Das eigene Leben. Die eigene Regie.</mark> Kaffee trinken gehen. Ins Kino. Im Park spazieren. <mark class="problem">Auf die Toilette gehen.</mark> Gedichte schreiben. Bücher lesen. Eigene Ideen verwirklichen. Für die meisten von uns ist das selbstverständlich. <mark>Wir schreiben unser Drehbuch selbst.</mark></p>
+        </div>
+      </div>
+      <figcaption class="bildzeile">Symbolbild, mit KI erstellt</figcaption>
+    </figure>
+    <p class="aufschrei" id="aufschrei"><span class="vorzeile">Mit einer Behinderung oder nach langer Krankheit wird vieles davon</span> <span class="flacker">schwierig.<br>Manchmal unmöglich.</span></p>
+    <div class="fotokarte oben zweites">
+      <img src="bilder/haende.jpg" alt="Schwarz-weiß: Eine Hand reicht eine Rolle Toilettenpapier, eine zweite Hand greift auf gleicher Höhe danach. Die Finger berühren sie fast.">
+      <div class="textkarte">
+        <p>Unterstützung ist kein Gefallen, sondern <mark>ein Recht</mark>. Und es gibt einen Weg, dieses Recht selbst in die Hand zu nehmen: das <mark class="problem">Persönliche Budget</mark>. Statt fertiger Hilfe gibt es in der Regel <mark>Geld</mark>. Nicht andere bestimmen, wie Unterstützung aussieht. Der Mensch entscheidet. <mark class="problem">Er schreibt das Drehbuch selbst.</mark></p>
+      </div>
+    </div>
+    <p class="bildzeile">Symbolbild, mit KI erstellt</p>
+    <p class="aufatmen" id="aufatmen"><span class="vorzeile">Das eigene Leben leben.</span> <span class="licht">Mittendrin</span> <span class="licht klein">statt außen vor.</span></p>
+    <div class="fotokarte oben drittes">
+      <img src="bilder/kette.jpg" alt="Schwarz-weiß: Ein Mann mit einer Mappe unter dem Arm geht neben einer jungen Frau im Rollstuhl durch einen hellen Flur mit großen Fenstern. Sie fährt voraus und lacht, er lächelt sie an.">
+      <div class="textkarte">
+      <p>Ein Recht nützt nur, wenn man davon weiß. Wir erklären, was das Persönliche Budget möglich macht, und begleiten Menschen auf dem Weg zur Entscheidung. Für den Menschen ist diese Begleitung <mark>kostenlos</mark>. Den Antrag stellt er <mark>selbst</mark>. <mark class="problem">Wir gehen mit.</mark></p>
+      <p class="rollengeber-erklaert"><b>Hier kommen Sie ins Spiel: als Rollengeber.</b> Rollengeber sind Unternehmen aus unserer Region. Mit <b>500 € netto</b> ermöglichen Sie einem Menschen die Begleitung auf diesem Weg.</p>
+    </div>
+    </div>
+    <p class="bildzeile">Symbolbild, mit KI erstellt</p>
+    <p class="aufatmen blau"><span class="vorzeile">Sie sorgen dafür, dass ein Mensch</span> <span class="licht">seine Rolle im Leben</span> <span class="licht klein">spielen kann.</span></p>
+
+  </div>
+</section>
+
+<!-- ZAHLEN -->
+<section class="innen zahlen-abschnitt" aria-label="Zahlen">
+  <div class="fotokarte oben viertes">
+    <img src="bilder/drehbuch.jpg" alt="Schwarz-weiß: Eine Frau mit kurzen grauen Haaren sitzt lächelnd an ihrem Küchentisch und schreibt ihren Wochenplan in ein Notizbuch. Neben ihr lehnt ein Gehstock, auf dem Tisch stehen ein Kalender und eine Tasse, daneben liegen Eintrittskarten.">
+    <div class="textkarte">
+      <p>Eine Rolle spielen ist das eine. Das Drehbuch selbst schreiben ist das <mark class="problem">Persönliche Budget</mark>. Wer eine Assistenz braucht, sucht sie selbst aus. Er entscheidet, wer ihn zum Training fährt, wann er ins Theater geht und wie sein Alltag aussieht. <mark>Aus vorgegebenen Möglichkeiten werden eigene Entscheidungen.</mark> <mark class="problem">Der Mensch führt Regie.</mark> Doch nur wenige nutzen diese Möglichkeit. Wie selten dieses Recht tatsächlich genutzt wird, zeigen die Zahlen.</p>
+    </div>
+  </div>
+    <p class="bildzeile">Symbolbild, mit KI erstellt</p>
+  <div class="zahlen">
+    <div class="zk blau"><div class="zahl">3,2 Mio.</div><p>Anträge auf Reha- und Teilhabeleistungen wurden 2024 gestellt.</p></div>
+    <div class="zk blau"><div class="zahl">5.640</div><p>Anträge auf ein Persönliches Budget gab es 2024.</p></div>
+    <div class="zk blau"><div class="zahl">4.877</div><p>Persönliche Budgets wurden 2024 bewilligt.</p></div>
+  </div>
+  <p class="aufatmen blau zahlen-band"><span class="vorzeile">Nur</span> <span class="licht">0,2 Prozent</span> <span class="vorzeile zweite">aller entschiedenen Anträge auf Reha- und Teilhabeleistungen</span> <span class="licht klein">waren ein Persönliches Budget.</span></p>
+  <p class="zahlen-bezug">Gezählt sind die Neuanträge 2024 bei den Trägern, die an den Bericht gemeldet haben.</p>
+  <p class="quellen">Quelle: BAR, Teilhabeverfahrensbericht 2025, Berichtsjahr 2024 (Neuanträge; Persönliche Budgets trägerspezifisch und trägerübergreifend; nur meldende Träger)</p>
+</section>
+
+<!-- WAS ES IST -->
+<section class="abschnitt" id="was">
+  <div class="innen">
+    <div class="fotokarte oben fuenftes">
+      <img src="bilder/regie.jpg" alt="Schwarz-weiß: Sieben sehr unterschiedliche Menschen sitzen in einem hellen Raum mit großen Fenstern nebeneinander auf Regiestühlen und halten Drehbücher: eine ältere Frau, ein älterer Mann mit Gehstock, eine Frau mit Brille und Locken, ein Jugendlicher mit Kopfhörern, ein junger Mann im Rollstuhl, ein Mann im karierten Hemd und eine lachende junge Frau mit Hörgerät.">
+      <div class="textkarte">
+        <p>Das Persönliche Budget kommt für Menschen mit Behinderungen infrage und für Menschen, die von einer Behinderung bedroht sind. Ob die Voraussetzungen erfüllt sind, wird im Einzelfall geprüft. <mark class="problem">Ein Schwerbehindertenausweis ist dafür nicht erforderlich. Ein Pflegegrad ebenfalls nicht.</mark> Auch psychische Erkrankungen, die Folgen eines Schlaganfalls oder ME/CFS können dazugehören, wenn sie den Alltag voraussichtlich <mark>länger als sechs Monate</mark> erschweren. <mark>Eine solche Situation kann auch Menschen in Ihrem Betrieb oder deren Angehörige betreffen.</mark></p>
+      </div>
+    </div>
+    <p class="bildzeile">Symbolbild, mit KI erstellt</p>
+  </div>
+  <div class="paragrafkarte band">
+    <div class="p"><small>§</small>29</div>
+    <b>SGB IX</b>
+    <span>Teilhabe ist kein Gefallen. Sie ist ein Recht.</span>
+    <a class="band-link" href="#gesetze">Die Gesetze im Wortlaut</a>
+  </div>
+  <div class="innen">
+    <div class="fotokarte oben sechstes">
+      <img src="bilder/papier.jpg" alt="Schwarz-weiß: Ein älterer Mann sitzt lachend und entspannt am Esstisch im Wohnzimmer. Ihm gegenüber sortiert eine lächelnde Frau mit Zopf einen Stapel Briefe und Formulare in ordentliche Stapel mit Registerzetteln.">
+      <div class="textkarte">
+        <p>Wieder selbst über das eigene Leben bestimmen. Das wollen viele. Doch selbst wer sein Recht kennt, steht oft vor einem <mark>Berg Papier</mark>: Unterlagen, Kostenplan, Termine. Dazu die Frage: Wo fängt man überhaupt an? <mark class="problem">Genau hier setzen wir an.</mark> Wir sortieren gemeinsam, erklären jeden Schritt und nehmen dem Papierkram den Schrecken.</p>
+      </div>
+    </div>
+    <p class="bildzeile">Symbolbild, mit KI erstellt</p>
+  </div>
+</section>
+
+<!-- ABLAUF -->
+<section class="abschnitt ablauf-direkt" id="ablauf">
+  <div class="innen">
+    <div class="schritte">
+      <div class="schritt start-schritt"><div class="nr">1</div><h3>Sie werden Rollengeber</h3><p>Mit 500 € netto ermöglichen Sie einem Menschen die Begleitung auf dem Weg zum Persönlichen Budget. Für ihn ist sie kostenlos.</p></div>
+      <div class="schritt blau-schritt"><div class="nr">2</div><h3>Das Persönliche Budget kennenlernen</h3><p>Ein Mensch erfährt, was das Persönliche Budget bedeutet und welche Möglichkeiten es für sein eigenes Leben eröffnet.</p></div>
+      <div class="schritt blau-schritt"><div class="nr">3</div><h3>Gemeinsam Ordnung schaffen</h3><p>Wir ordnen gemeinsam die Unterlagen, erstellen eine Übersicht der geplanten Kosten und planen die nächsten Schritte.</p></div>
+      <div class="schritt blau-schritt"><div class="nr">4</div><h3>Den Antrag vorbereiten</h3><p>Wir bereiten den Antrag gemeinsam vor, vollständig und gut sortiert. Den Antrag stellt der Mensch selbst. Auf Wunsch begleiten wir ihn zum Gespräch mit der zuständigen Stelle.</p></div>
+      <div class="schritt blau-schritt"><div class="nr">5</div><h3>Sie erfahren, wie es weitergeht</h3><p>Sie erfahren, wenn der Antrag gestellt ist und wenn die Entscheidung vorliegt. So sehen Sie, was aus Ihrem Beitrag wird. Den Namen nennen wir nur, wenn der Mensch zustimmt.</p></div>
+    </div>
+    <div class="dranbleiben"><h3>Wir bleiben dran, bis eine Entscheidung steht.</h3><p>Auch wenn es einen zweiten Anlauf braucht, lassen wir niemanden allein. Wir begleiten weiter. Persönlich und auf Wunsch direkt zu Hause oder im Verein.</p><p>Wie es weitergeht, entscheidet der Mensch selbst. Einen Widerspruch legt er in eigenem Namen ein. Wir gehen den Bescheid gemeinsam durch, behalten Fristen und Unterlagen im Blick und stellen fehlende Nachweise zusammen. Wenn gewünscht, kommen wir mit zu Terminen.</p><p>Bei rechtlichen Fragen holen wir erfahrene Beratungsstellen oder Fachanwälte mit ins Boot.</p><p class="klein">Wir begleiten den Weg bis zur Entscheidung. Eine rechtliche Prüfung oder Vertretung übernehmen wir nicht. Wenn sie erforderlich wird, helfen wir dabei, geeignete Fachleute einzubeziehen.</p></div>
+    <details class="eutb">
+      <summary>Und die kostenlosen Beratungsstellen?</summary>
+      <p>Es gibt gute kostenlose Beratung, zum Beispiel die Ergänzende unabhängige Teilhabeberatung (EUTB). Wir sehen sie als Partner.</p>
+      <p>Beratung zeigt Möglichkeiten auf. Wir gehen den nächsten Schritt gemeinsam: Wir kommen nach Hause oder in den Verein, ordnen die Unterlagen und begleiten auf Wunsch zum Gespräch mit der zuständigen Stelle.</p>
+      <p>Die Ergänzende unabhängige Teilhabeberatung steht in § 32 SGB IX. <a href="#gesetze">Wortlaut</a> · <a href="https://www.teilhabeberatung.de" target="_blank" rel="noopener">Beratungsstellen finden</a></p>
+    </details>
+  </div>
+  <div class="paragrafkarte band regie-band">
+    <span>Das Persönliche Budget stärkt</span>
+    <p class="p regie-licht">die eigene Regie.</p>
+  </div>
+  <div class="innen">
+    <figure class="fotokarte oben siebtes">
+      <img src="bilder/bruder.jpg" alt="Schwarz-weiß-Foto: Marco Rietz im weißen Strickpullover lächelt in die Kamera. Neben ihm sitzt sein Bruder im Rollstuhl, in einer dunklen Jacke.">
+      <div class="textkarte">
+        <p>Mein Name ist Marco Rietz. Ich kenne diesen Weg <mark>aus eigener Erfahrung</mark>. Mein Bruder Mathias hat seit seiner Geburt eine Behinderung. Im November 2026 haben wir für ihn ein Persönliches Budget beantragt. Dabei habe ich selbst erlebt, wie viel Wissen, Vorbereitung und Durchhaltevermögen dieser Weg verlangt. Daraus ist der Budget-Lotse entstanden. Eine Begleitung für Menschen, die ihr Recht auf ein Persönliches Budget in die eigene Hand nehmen wollen. <mark class="problem">Ich begleite sie selbst und bleibe dran, bis eine Entscheidung steht.</mark></p>
+      </div>
+      <figcaption class="bildzeile">Marco Rietz mit seinem Bruder · echtes Foto, mit KI nachbearbeitet</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- DIE FRAGE -->
+<section class="frage neon-frage" id="frage">
+  <div class="innen frage-innen">
+    <p class="frage-text">Wir sind da. Die Begleitung steht. Damit sie den Menschen nichts kostet,</p>
+    <p class="frage-text">braucht es Unternehmen, die über Zusammenhalt nicht nur sprechen. Sondern ihn sichtbar machen.</p>
+    <p class="frage-sie"><span class="es-braucht">Es braucht:</span><span class="licht">Sie.</span></p>
+    <a class="knopf licht-knopf" href="#mitmachen">Rollengeber werden</a>
+  </div>
+</section>
+
+<!-- WEGBEREITER / SCHIRMHERREN -->
+<section class="abschnitt oliver-abschnitt" id="wegbereiter">
+  <div class="innen">
+    <div class="schirm-kopf">
+      <h2>Die <span class="orange-wort">Schirmherren</span>.</h2>
+      <p class="rollen-satz">Sie tragen die Idee in ihre Region<br><span>und öffnen Türen für weitere Rollengeber.</span></p>
+    </div>
+    <div class="schirm-paar">
+      <figure class="schirm-person">
+        <div class="schirm-foto"><img src="bilder/oliver_quadrat.jpg" alt="Oliver Brunn steht lächelnd im dunklen Anzug auf einer alten Holztreppe, eine Hand am Geländer, und zeigt den Daumen nach oben."></div>
+        <figcaption class="schirm-text">
+          <p class="schirm-rolle">Erster Rollengeber</p>
+          <h3>Oliver Brunn</h3>
+          <p class="schirm-gebiet">Mansfeld-Südharz · Salzland · Harz</p>
+          <p>Als Rollengeber der ersten Stunde macht er möglich, dass Marcos Bruder Mathias wieder sein eigenes Drehbuch schreiben kann. Danach hat er weitere Unternehmer aus der Region angesprochen.</p>
+          <div class="schirm-logo"><img src="bilder/bvmw_logo.png" alt="Der Mittelstand. BVMW"><span>Der Mittelstand. BVMW<br>Aschersleben</span></div>
+        </figcaption>
+      </figure>
+      <figure class="schirm-person">
+        <div class="schirm-foto"><img src="bilder/marko_rossmann.jpg" alt="Marko Rossmann im grauen Sakko und weißen Hemd lächelt in die Kamera. Hinter ihm ein iO-Markt-Laden mit Obstkisten vor dem Eingang."></div>
+        <figcaption class="schirm-text">
+          <p class="schirm-rolle">Rollengeber</p>
+          <h3>Marko Rossmann</h3>
+          <p class="schirm-gebiet">Nordthüringen</p>
+          <p>Mit <span style="text-transform:none">iO</span> MARKT macht er möglich, dass ein Mensch im Mansfelder Land sein eigenes Drehbuch schreibt. Als Schirmherr steht er für die Initiative in Nordthüringen.</p>
+          <a class="schirm-logo" href="https://iomarkt.de" target="_blank" rel="noopener"><img src="bilder/iomarkt_logo.png" alt="iO MARKT – zur Webseite"><span>iO MARKT<br>immer offen</span></a>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- LEITGEDANKE -->
+<section class="leitgedanke aemr">
+  <div class="innen">
+    <p class="motto-kopf">Allgemeine Erklärung der Menschenrechte · Artikel 1</p>
+    <p class="motto"><span class="licht">„Alle Menschen sind frei und gleich an Würde und Rechten geboren. Sie sind mit Vernunft und Gewissen begabt und sollen einander im Geiste der Brüderlichkeit begegnen.“</span></p>
+    <p class="motto-quelle">Vereinte Nationen, 10. Dezember 1948</p>
+    <div class="erzaehlung">
+      <p>Ein Mensch bekommt Unterstützung. Ein anderer macht sie möglich.</p>
+    </div>
+  </div>
+</section>
+
+<!-- UNSERE WEGBEREITER -->
+<section class="abschnitt" id="partner">
+  <div class="innen">
+    <figure class="fotokarte oben stuehle-karte">
+      <img src="bilder/stuehle.jpg" alt="Schwarz-weiß: In einem hellen Raum mit großen Fenstern und Pflanzen sitzen drei lachende Unternehmer auf Regiestühlen, ein Handwerker, eine Frau im Blazer und ein Bäcker mit Schürze. Jeder hält stolz eine Rolle Toilettenpapier, der Bäcker hebt seine hoch. Daneben stehen zwei leere Regiestühle.">
+      <div class="textkarte">
+        <h2><span class="linie orange-wort">Hier ist noch Platz.<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 13 C 60 5, 140 4, 297 9" fill="none" stroke="#263D50" stroke-width="7" stroke-linecap="round"/></svg></span></h2>
+        <p>Ihr Unternehmen zeigt, dass Verantwortung in der Region nicht bei Worten aufhört. Mit Ihrem Beitrag begleiten wir einen Menschen persönlich bis zur Entscheidung über seinen Antrag.</p>
+        <h3>So wird Ihr Engagement sichtbar</h3>
+        <ul class="haken">
+          <li><b>Sichtbarkeit:</b> Ihr Unternehmen wird im Projekt-Abspann als Rollengeber genannt, auf dieser Seite, unserer Homepage und im Budget-Lotsen. Dazu erhalten Sie das Zeichen „Partner für Teilhabe 2027“ für Webseite, E-Mail-Signatur und Stellenanzeigen.</li>
+          <li><b>Anerkennung:</b> Sie erhalten eine Urkunde und eine Vorlage für Ihren LinkedIn-Beitrag. Auf Wunsch stellen wir Ihr Engagement bei einem BVMW-Treffen vor.</li>
+          <li><b>Rückmeldung:</b> Sie erfahren, wenn der Antrag gestellt ist und die Entscheidung vorliegt. Persönliche Angaben und Falldetails bleiben vertraulich.</li>
+        </ul>
+        <h3>Dazu ein KI-gestütztes Werkzeug für Ihren Betrieb</h3>
+        <p>Haben Sie Angestellte? Das Werkzeug zeigt Möglichkeiten und Ansprüche auf, die Sie als Arbeitgeber haben, wenn Mitarbeiter erkranken.</p>
+        <ul class="haken">
+          <li><b>Lohn zurückbekommen:</b> Kleinere Betriebe können sich über die Umlage U1 einen Teil der Lohnfortzahlung erstatten lassen. Das Geld gibt es allerdings nur auf Antrag.</li>
+          <li><b>Wiedereinstieg ermöglichen:</b> Ist ein Mitarbeiter innerhalb eines Jahres länger als sechs Wochen arbeitsunfähig, müssen Sie ein betriebliches Eingliederungsmanagement (BEM) anbieten. Das Werkzeug zeigt Ihnen, wie das funktioniert.</li>
+          <li><b>Zuschüsse nutzen:</b> Kehrt jemand nach einer Krankheit oder einem Unfall mit Einschränkungen an den Arbeitsplatz zurück, können Zuschüsse möglich sein – etwa für die Anpassung des Arbeitsplatzes oder zum Ausgleich von Lohnkosten.</li>
+        </ul>
+        <figure class="zeichen-beispiel">
+          <svg class="zeichen-bild" viewBox="0 0 820 170" role="img" aria-label="Beispiel: Zeichen Partner für Teilhabe 2027 mit Feld für Ihr Firmenlogo">
+<rect x="2" y="2" width="816" height="166" rx="18" fill="#FBF7F0" stroke="#DCCFBA" stroke-width="2"/>
+<rect x="30" y="133.0" width="108" height="12" rx="2.2" fill="#263D50"/><rect x="30" y="111.4" width="43.2" height="12" rx="2.2" fill="#E76C35"/><rect x="94.8" y="111.4" width="43.2" height="12" rx="2.2" fill="#E76C35"/><rect x="30" y="89.8" width="108" height="12" rx="2.2" fill="#263D50"/><rect x="30" y="68.2" width="108" height="12" rx="2.2" fill="#263D50"/><rect x="30" y="46.6" width="108" height="12" rx="2.2" fill="#263D50"/><rect x="30" y="25.0" width="108" height="12" rx="2.2" fill="#263D50"/>
+<line x1="166" y1="30" x2="166" y2="140" stroke="#DCCFBA" stroke-width="2"/>
+<text x="190" y="78" font-family="Archivo,Arial,sans-serif" font-weight="800" font-size="26" textLength="330" lengthAdjust="spacingAndGlyphs" fill="#263D50">PARTNER FÜR TEILHABE</text>
+<text x="190" y="116" font-family="Archivo,Arial,sans-serif" font-weight="700" font-size="22" letter-spacing="5" fill="#E76C35">2027</text>
+<text x="268" y="115" font-family="Atkinson Hyperlegible,Verdana,sans-serif" font-size="16" fill="#5F5C55">eigene-regie.de</text>
+<rect x="548" y="14" width="258" height="142" rx="12" fill="#fff" stroke="#E76C35" stroke-width="2.5" stroke-dasharray="9 7"/>
+<text x="677" y="36" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-weight="700" font-size="11" letter-spacing="3" fill="#5F5C55">ROLLENGEBER</text>
+<text x="677" y="98" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-weight="800" font-size="34" fill="#C9C1B4">IHR LOGO</text>
+<text x="677" y="140" text-anchor="middle" font-family="Atkinson Hyperlegible,Verdana,sans-serif" font-size="15" fill="#343431">Ihr Betrieb · Ihr Ort</text>
+</svg>
+        </figure>
+        <p class="klein">Sponsoring mit Rechnung, keine Spende · Partnerschaft bis 31.12.2027</p>
+      </div>
+      <figcaption class="bildzeile">Symbolbild, mit KI erstellt</figcaption>
+    </figure>
+    <div class="abspann" aria-label="Abspann">
+      <p class="abspann-kopf">Abspann</p>
+      <dl>
+        <dt>Regie</dt><dd>Der Mensch, um den es geht</dd>
+        <dt>Begleitung</dt><dd>Marco Rietz · Budget-Lotse</dd>
+        <dt>Erster Rollengeber</dt><dd>Oliver Brunn · Aschersleben</dd>
+        <dt>Rollengeber</dt><dd><span><span style="text-transform:none">iO</span> MARKT · Nordthüringen</span><a href="https://iomarkt.de" target="_blank" rel="noopener"><img class="abspann-logo abspann-logo-voll" src="bilder/iomarkt_logo.png" alt="iO MARKT – zur Webseite"></a><!-- ERST NACH SCHRIFTLICHER ZUSTIMMUNG DER ELTERN EINBLENDEN:
+          <span class="abspann-satz">Damit begleiten wir E. und ihre Eltern aus dem Mansfelder Land, bis über das Persönliche Budget entschieden ist.</span> --></dd>
+        <dt>Möglich gemacht von</dt><dd><a class="abspann-frei" href="#mitmachen">Ihr Betrieb</a><a class="abspann-hinweis" href="#mitmachen">Jetzt als Rollengeber eintragen →</a></dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- KASSE -->
+<section class="kasse-band" id="mitmachen">
+  <div class="innen">
+    <div class="kasse" id="kasse">
+      <h3>Wie viele Menschen dürfen ihr eigenes Drehbuch schreiben?</h3>
+      <p class="kasse-bruecke">Mit jedem Beitrag ermöglichen Sie einem Menschen die persönliche Begleitung bis zur Entscheidung über seinen Antrag.</p>
+      <div class="tabs" aria-hidden="true"><span>Anzahl</span><span>Kontakt</span><span>Zahlung</span><span>Danke</span></div>
+
+      <div data-schritt="0">
+        <span class="label sie-entscheiden">Sie entscheiden</span>
+        <div class="wahl" id="wahl">
+          <button type="button" data-n="1">1 Begleitung</button>
+          <button type="button" data-n="2">2 Begleitungen</button>
+          <button type="button" data-n="3">3 Begleitungen</button>
+          <button type="button" data-n="5">5 Begleitungen</button>
+        </div>
+        <div class="summe"><span>Ihr Beitrag</span><b id="summe">500 € netto</b><span class="klein" id="brutto">595,00 € brutto inkl. 19 % USt.</span></div>
+        <p class="klein" style="margin-top:12px">Bei Vorliegen der gesetzlichen Voraussetzungen sind Betriebsausgabe und Vorsteuerabzug möglich.</p>
+        <div class="weiter"><span></span><button class="knopf" type="button" data-geh="1">Weiter</button></div>
+      </div>
+
+      <div data-schritt="1" hidden>
+        <div class="felder">
+          <div><label for="betrieb">Unternehmen</label><input type="text" id="betrieb" autocomplete="organization"></div>
+          <div><label for="person">Ansprechpartner</label><input type="text" id="person" autocomplete="name"></div>
+          <div><label for="mail">E-Mail</label><input type="email" id="mail" autocomplete="email"></div>
+          <div><label for="tel">Telefon (wenn Sie mögen)</label><input type="tel" id="tel" autocomplete="tel"></div>
+          <div class="voll"><label for="nachricht">Nachricht (wenn Sie mögen)</label><textarea id="nachricht"></textarea></div>
+        </div>
+        <p class="fehler" id="fehler" role="alert"></p>
+        <div class="weiter"><button class="knopf rand" type="button" data-geh="0">Zurück</button><button class="knopf" type="button" data-geh="2">Weiter</button></div>
+      </div>
+
+      <div data-schritt="2" hidden>
+        <div class="zahlarten" role="radiogroup" aria-label="Zahlart">
+          <label class="zahlart"><input type="radio" name="zahlart" value="rechnung" checked><span><b>Rechnung</b><small>Sie bekommen eine Rechnung auf Ihren Betrieb per E-Mail und überweisen.</small></span></label>
+        </div>
+        <div class="weiter"><button class="knopf rand" type="button" data-geh="1">Zurück</button><button class="knopf" type="button" data-geh="3">Abschließen</button></div>
+      </div>
+
+      <div data-schritt="3" hidden class="danke">
+        <p><b>Danke, dass Sie Rollengeber werden.</b> Schicken Sie mir diese Nachricht per E-Mail. Erst dann kommt sie bei mir an, und ich melde mich persönlich.</p>
+        <pre id="text"></pre>
+        <p class="hinweis" id="zahlhinweis" hidden></p>
+        <div class="weiter" style="justify-content:flex-start">
+          <a class="knopf" id="mailknopf" href="#">E-Mail öffnen</a>
+          <button class="knopf rand" type="button" id="kopieren">Text kopieren</button>
+          <span class="klein" id="kopiert" aria-live="polite"></span>
+        </div>
+        <p class="hinweis bestaetigt" id="bestaetigt" role="status" hidden><b>Vielen Dank!</b> Sobald Ihre E-Mail bei uns ankommt, melden wir uns umgehend bei Ihnen.</p>
+        <p class="klein" style="margin-top:14px">Ihre Angaben werden nicht auf dieser Webseite gespeichert.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAKT -->
+<section class="abschnitt" id="kontakt">
+  <div class="innen">
+    <h2 class="gross">Kontakt</h2>
+    <div class="karten">
+      <div class="karte infokarte" id="info">
+        <h3>Fragen? Infomaterial anfordern</h3>
+        <p>Sie möchten mehr über das Projekt wissen oder es im Betrieb weitergeben?</p>
+        <form id="infoform" novalidate>
+          <label for="i_name">Name</label><input type="text" id="i_name" autocomplete="name">
+          <label for="i_firma">Unternehmen (wenn Sie mögen)</label><input type="text" id="i_firma" autocomplete="organization">
+          <label for="i_mail">E-Mail</label><input type="email" id="i_mail" autocomplete="email">
+          <p class="fehler" id="i_fehler" role="alert"></p>
+          <button class="knopf" type="submit">Infomaterial anfordern</button>
+          <p class="hinweis bestaetigt" id="i_fertig" role="status" hidden><b>Vielen Dank!</b> Ihr E-Mail-Programm öffnet sich mit der fertigen Anfrage. Sobald Ihre E-Mail bei uns ankommt, melden wir uns umgehend bei Ihnen.</p>
+        </form>
+      </div>
+      <div class="karte marcokarte">
+        <h3>Marco Rietz</h3>
+        <div class="marcozeile">
+          <p>Nova|LI · Budget-Lotse<br>Hardenbergstr. 31<br>06456 Arnstein OT Wiederstedt</p>
+          <img class="marcofoto" src="bilder/marco_rietz.png" alt="Marco Rietz lächelt, das Kinn auf die gefalteten Hände gestützt.">
+        </div>
+        <p>Telefon / WhatsApp: <a href="tel:+4915167661204">01516 7661204</a><br>E-Mail: <a href="mailto:marco@eigene-regie.de">marco@eigene-regie.de</a><br>Auch bei <a href="https://www.linkedin.com/in/marco-rietz-4b3878333/" target="_blank" rel="noopener">LinkedIn</a> und <a href="https://www.facebook.com/profile.php?id=61566400689173" target="_blank" rel="noopener">Facebook</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="abschnitt gesetze-seite reiter" id="gesetze" hidden>
+  <div class="innen">
+    <a class="zurueck" href="#">&larr; Zurück zur Startseite</a>
+    <h2 class="gross">Gesetze. <span class="orange-wort">So steht es geschrieben.</span></h2>
+    <p class="gesetze-intro">Auf diese Gesetze stützt sich unsere Seite. Hier stehen sie im Wortlaut, mit Link zum Original. Wir geben Orientierung. Rechtsberatung im Einzelfall gehört nicht dazu.</p>
+
+    <article class="gesetz">
+      <h3><span>§ 29 SGB IX</span> Persönliches Budget</h3>
+      <p class="worum">Das Recht, Leistungen zur Teilhabe als Persönliches Budget zu bekommen, in der Regel als Geld.</p>
+      <blockquote><b>Abs. 1 Satz 1</b> „Auf Antrag der Leistungsberechtigten werden Leistungen zur Teilhabe durch die Leistungsform eines Persönlichen Budgets ausgeführt, um den Leistungsberechtigten in eigener Verantwortung ein möglichst selbstbestimmtes Leben zu ermöglichen.“</blockquote>
+      <blockquote><b>Abs. 2 Satz 1 und 2</b> „Persönliche Budgets werden in der Regel als Geldleistung ausgeführt, bei laufenden Leistungen monatlich. In begründeten Fällen sind Gutscheine auszugeben.“</blockquote>
+      <a class="original" href="https://www.gesetze-im-internet.de/sgb_9_2018/__29.html" target="_blank" rel="noopener">§ 29 SGB IX im Original lesen</a>
+    </article>
+
+    <article class="gesetz">
+      <h3><span>§ 2 SGB IX</span> Wer gemeint ist</h3>
+      <p class="worum">Wer als Mensch mit Behinderung gilt oder von einer Behinderung bedroht ist. Ein Ausweis oder Pflegegrad wird hier nicht verlangt.</p>
+      <blockquote><b>Abs. 1 Satz 1 bis 3</b> „Menschen mit Behinderungen sind Menschen, die körperliche, seelische, geistige oder Sinnesbeeinträchtigungen haben, die sie in Wechselwirkung mit einstellungs- und umweltbedingten Barrieren an der gleichberechtigten Teilhabe an der Gesellschaft mit hoher Wahrscheinlichkeit länger als sechs Monate hindern können. Eine Beeinträchtigung nach Satz 1 liegt vor, wenn der Körper- und Gesundheitszustand von dem für das Lebensalter typischen Zustand abweicht. Menschen sind von Behinderung bedroht, wenn eine Beeinträchtigung nach Satz 1 zu erwarten ist.“</blockquote>
+      <a class="original" href="https://www.gesetze-im-internet.de/sgb_9_2018/__2.html" target="_blank" rel="noopener">§ 2 SGB IX im Original lesen</a>
+    </article>
+
+    <article class="gesetz">
+      <h3><span>§ 8 SGB IX</span> Wunsch- und Wahlrecht</h3>
+      <p class="worum">Berechtigte Wünsche der Menschen zählen, bei der Entscheidung und bei der Ausführung.</p>
+      <blockquote><b>Abs. 1 Satz 1</b> „Bei der Entscheidung über die Leistungen und bei der Ausführung der Leistungen zur Teilhabe wird berechtigten Wünschen der Leistungsberechtigten entsprochen.“</blockquote>
+      <a class="original" href="https://www.gesetze-im-internet.de/sgb_9_2018/__8.html" target="_blank" rel="noopener">§ 8 SGB IX im Original lesen</a>
+    </article>
+
+    <article class="gesetz">
+      <h3><span>§ 32 SGB IX</span> Ergänzende unabhängige Teilhabeberatung (EUTB)</h3>
+      <p class="worum">Kostenlose Beratung, unabhängig von Ämtern und Anbietern, schon bevor ein Antrag gestellt ist.</p>
+      <blockquote><b>Abs. 1</b> „Zur Stärkung der Selbstbestimmung von Menschen mit Behinderungen und von Behinderung bedrohter Menschen fördert das Bundesministerium für Arbeit und Soziales eine von Leistungsträgern und Leistungserbringern unabhängige ergänzende Beratung als niedrigschwelliges Angebot, das bereits im Vorfeld der Beantragung konkreter Leistungen zur Verfügung steht. Dieses Angebot besteht neben dem Anspruch auf Beratung durch die Rehabilitationsträger.“</blockquote>
+      <a class="original" href="https://www.gesetze-im-internet.de/sgb_9_2018/__32.html" target="_blank" rel="noopener">§ 32 SGB IX im Original lesen</a> · <a class="original" href="https://www.teilhabeberatung.de" target="_blank" rel="noopener">Beratungsstellen finden</a>
+    </article>
+
+    <p class="gesetze-stand">Quelle: Sozialgesetzbuch Neuntes Buch (SGB IX), gesetze-im-internet.de, Bundesministerium der Justiz. Abgerufen am 04.12.2026.</p>
+    <a class="knopf" href="#">Zurück zur Startseite</a>
+  </div>
+</section>
+
+<section class="abschnitt gesetze-seite reiter" id="impressum" hidden>
+  <div class="innen">
+    <a class="zurueck" href="#">&larr; Zurück zur Startseite</a>
+    <h2 class="gross">Impressum</h2>
+    <article class="gesetz">
+      <h3>Angaben gemäß § 5 DDG</h3>
+      <p>Marco Rietz<br>Nova|LI · Budget-Lotse<br>Hardenbergstr. 31<br>06456 Arnstein OT Wiederstedt</p>
+    </article>
+    <article class="gesetz">
+      <h3>Kontakt</h3>
+      <p>Telefon / WhatsApp: <a href="tel:+4915167661204">01516 7661204</a><br>E-Mail: <a href="mailto:marco@eigene-regie.de">marco@eigene-regie.de</a></p>
+    </article>
+    <article class="gesetz">
+      <h3>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h3>
+      <p>Marco Rietz, Anschrift wie oben</p>
+    </article>
+    <article class="gesetz">
+      <h3>Bilder</h3>
+      <p>Bilder mit dem Hinweis „Symbolbild“ wurden mit KI erstellt. Das Foto von Oliver Brunn und das Foto von Marco Rietz mit seinem Bruder sind echte Fotos. Beim Foto von Marko Rossmann ist der Laden im Hintergrund mit KI gestaltet.</p>
+    </article>
+    <p class="gesetze-stand"><a class="original" href="https://www.gesetze-im-internet.de/ddg/__5.html" target="_blank" rel="noopener">§ 5 DDG im Original lesen</a></p>
+    <a class="knopf" href="#">Zurück zur Startseite</a>
+  </div>
+</section>
+
+<section class="abschnitt gesetze-seite reiter" id="datenschutz" hidden>
+  <div class="innen">
+    <a class="zurueck" href="#">&larr; Zurück zur Startseite</a>
+    <h2 class="gross">Datenschutz</h2>
+    <p class="gesetze-intro">Kurz gesagt: Diese Seite speichert nichts über Sie, setzt keine Cookies und zählt keine Besucher. Daten erreichen uns nur, wenn Sie uns selbst schreiben oder anrufen.</p>
+    <article class="gesetz">
+      <h3>Verantwortlich</h3>
+      <p>Marco Rietz · Nova|LI · Budget-Lotse<br>Hardenbergstr. 31, 06456 Arnstein OT Wiederstedt<br>E-Mail: <a href="mailto:marco@eigene-regie.de">marco@eigene-regie.de</a> · Telefon / WhatsApp: <a href="tel:+4915167661204">01516 7661204</a></p>
+    </article>
+    <article class="gesetz">
+      <h3>Wo die Seite liegt (Hosting)</h3>
+      <p>Die Seite wird über GitHub Pages ausgeliefert, einen Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Damit die Seite in Ihrem Browser erscheint, verarbeitet GitHub technisch notwendige Daten, vor allem Ihre IP-Adresse, Datum und Uhrzeit des Abrufs und Angaben zum Browser. GitHub kann diese Daten in Protokolldateien speichern, um den Dienst sicher zu betreiben. Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren, erreichbaren Seite (Art. 6 Abs. 1 lit. f DSGVO). Die Übermittlung in die USA stützt sich auf den Angemessenheitsbeschluss der EU-Kommission zum EU-US Data Privacy Framework (Durchführungsbeschluss (EU) 2023/1795), nach dem GitHub zertifiziert ist. Mehr dazu: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
+    </article>
+    <article class="gesetz">
+      <h3>Schriften, Bilder, Cookies</h3>
+      <p>Schriften und Bilder liegen auf unserem eigenen Speicherplatz. Es werden keine Inhalte von Google oder anderen Anbietern nachgeladen. Wir setzen keine Cookies, keine Analyse-Werkzeuge und keine Werbung ein.</p>
+    </article>
+    <article class="gesetz">
+      <h3>Kasse und Kontaktformular</h3>
+      <p>Was Sie in die Kasse oder das Formular eintragen, bleibt in Ihrem Browser. Die Seite verschickt und speichert nichts. Mit dem Knopf öffnet sich Ihr eigenes E-Mail-Programm mit einer fertigen Nachricht. Erst wenn Sie diese selbst abschicken, erhalten wir Ihre Angaben.</p>
+    </article>
+    <article class="gesetz">
+      <h3>Wenn Sie uns schreiben oder anrufen</h3>
+      <p>Wir nutzen Ihre Angaben nur, um Ihre Anfrage zu beantworten, eine Partnerschaft abzuwickeln und die Rechnung zu stellen (Art. 6 Abs. 1 lit. b DSGVO, bei allgemeinen Anfragen lit. f). Unser E-Mail-Postfach liegt bei der IONOS SE, Elgendorfer Str. 57, 56410 Montabaur. Rechnungen und Geschäftsbriefe bewahren wir so lange auf, wie es das Steuer- und Handelsrecht verlangt (§ 147 AO, § 257 HGB). Alles andere löschen wir, wenn es nicht mehr gebraucht wird.</p>
+    </article>
+    <article class="gesetz">
+      <h3>Ihre Rechte</h3>
+      <p>Sie können jederzeit Auskunft über Ihre Daten verlangen und sie berichtigen, löschen oder einschränken lassen. Sie können der Verarbeitung widersprechen und Ihre Daten in einem gängigen Format erhalten (Art. 15 bis 21 DSGVO). Eine kurze E-Mail an uns genügt. Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO), zum Beispiel beim Landesbeauftragten für den Datenschutz Sachsen-Anhalt.</p>
+    </article>
+    <p class="gesetze-stand"><a class="original" href="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679" target="_blank" rel="noopener">DSGVO im Original lesen</a> · Stand: Dezember 2026</p>
+    <a class="knopf" href="#">Zurück zur Startseite</a>
+  </div>
+</section>
+
+<footer>
+  <div class="innen">
+    <p><a href="#gesetze">Gesetze im Wortlaut</a> · <a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a></p>
+    <p>Marco Rietz bei <a href="https://www.linkedin.com/in/marco-rietz-4b3878333/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.facebook.com/profile.php?id=61566400689173" target="_blank" rel="noopener">Facebook</a></p>
+    <p><b>Impressum</b> · Marco Rietz · Nova|LI · Budget-Lotse · Hardenbergstr. 31 · 06456 Arnstein OT Wiederstedt · marco@eigene-regie.de</p>
+    <p>Der Budget-Lotse zeigt, was im Gesetz steht, und hilft beim Ordnen. Er ersetzt keine Rechtsberatung im Einzelfall. Diese Seite speichert nichts und setzt keine Cookies. Bilder mit dem Hinweis „Symbolbild“ wurden mit KI erstellt.</p>
+  </div>
+</footer>
+
+<div class="werkzeug" id="werkzeug" hidden>
+  <span class="meldung" id="w_meldung" hidden></span>
+  <button type="button" id="w_mark" hidden>Leuchtstift</button>
+  <button type="button" id="w_problem" hidden>Problem-Balken</button>
+  <button type="button" id="w_weg" hidden>Markierung weg</button>
+  <button type="button" id="w_abbrechen" hidden>Abbrechen</button>
+  <button type="button" class="haupt" id="w_speichern" hidden>Speichern</button>
+  <button type="button" class="haupt" id="w_start">Texte bearbeiten</button>
+</div>
+
+<script>
+{
+/* Zahlungslinks: hier eintragen, sobald die Konten eingerichtet sind.
+   PAYPAL_ME z. B. "https://paypal.me/meinname" · KARTE_LINK z. B. ein Stripe-Zahlungslink */
+const PAYPAL_ME = "";
+const KARTE_LINK = "";
+const PREIS = 500, MAIL = "marco@eigene-regie.de";
+const $ = id => document.getElementById(id);
+const euro = x => x.toLocaleString("de-DE") + " €";
+const euro2 = x => x.toLocaleString("de-DE", {minimumFractionDigits:2, maximumFractionDigits:2}) + " €";
+let n = 1;
+const brutto = () => Math.round(n * PREIS * 119) / 100;
+
+function zeigeSumme(){
+  $("summe").textContent = euro(n * PREIS) + " netto";
+  $("brutto").textContent = euro2(brutto()) + " brutto inkl. 19 % USt.";
+  document.querySelectorAll("#wahl button").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.n === n)));
+}
+document.querySelectorAll("#wahl button").forEach(b => b.addEventListener("click", () => { n = +b.dataset.n; zeigeSumme(); }));
+
+const tabs = [...document.querySelectorAll(".tabs span")];
+function geh(ziel){
+  document.querySelectorAll("[data-schritt]").forEach(s => s.hidden = +s.dataset.schritt !== ziel);
+  tabs.forEach((t, i) => { t.className = i < ziel ? "fertig" : i === ziel ? "jetzt" : ""; });
+}
+const wert = id => $(id).value.trim();
+function danke(){
+  const art = document.querySelector("input[name=zahlart]:checked").value;
+  const artText = {rechnung:"Rechnung", paypal:"PayPal", karte:"Kreditkarte"}[art];
+  const t = ["Hallo Marco,", "", `wir möchten als Rollengeber ${n === 1 ? "eine Begleitung" : n + " Begleitungen"} ermöglichen.`,
+    `(${euro2(n * PREIS)} netto, ${euro2(brutto())} brutto)`, `Zahlart: ${artText}`, "",
+    `Unternehmen: ${wert("betrieb")}`, `Ansprechpartner: ${wert("person") || "–"}`, `E-Mail: ${wert("mail") || "–"}`, `Telefon: ${wert("tel") || "–"}`,
+    ...(wert("nachricht") ? ["", wert("nachricht")] : []), "", "Bitte melden Sie sich bei uns.", "", "Viele Grüße", wert("person") || wert("betrieb")].join("\n");
+  $("text").textContent = t;
+  $("mailknopf").href = "mailto:" + MAIL + "?subject=" + encodeURIComponent("Rollengeber – " + wert("betrieb")) + "&body=" + encodeURIComponent(t);
+  const h = $("zahlhinweis");
+  h.hidden = false; h.textContent = "Die Rechnung schicke ich Ihnen per E-Mail.";
+}
+document.querySelectorAll("[data-geh]").forEach(b => b.addEventListener("click", () => {
+  const ziel = +b.dataset.geh;
+  if (ziel === 2) {
+    const f = $("fehler");
+    if (!wert("betrieb")) { f.textContent = "Bitte tragen Sie Ihr Unternehmen ein."; return; }
+    if (!wert("mail") && !wert("tel")) { f.textContent = "Bitte geben Sie eine E-Mail oder Telefonnummer an, damit ich mich melden kann."; return; }
+    f.textContent = "";
+  }
+  if (ziel === 3) danke();
+  geh(ziel);
+  $("kasse").scrollIntoView({behavior:"smooth", block:"start"});
+}));
+$("mailknopf").addEventListener("click", () => { $("bestaetigt").hidden = false; });
+$("kopieren").addEventListener("click", () => {
+  const el = $("text"), k = $("kopiert");
+  navigator.clipboard.writeText(el.textContent).then(() => k.textContent = "Kopiert.").catch(() => {
+    const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+    k.textContent = "Text ist markiert. Bitte mit Strg+C kopieren.";
+  });
+});
+zeigeSumme(); geh(0);
+
+/* Reiter „Gesetze“ und „Impressum“: zeigen nur ihre eigene Seite */
+(() => {
+  const reiter = [...document.querySelectorAll("section.reiter")];
+  const zeige = () => {
+    const aktiv = reiter.find(r => "#" + r.id === location.hash);
+    document.body.classList.toggle("nur-reiter", !!aktiv);
+    reiter.forEach(r => { r.hidden = r !== aktiv; r.classList.toggle("reiter-aktiv", r === aktiv); });
+    if (aktiv) { window.scrollTo({ top: 0, behavior: "instant" }); return; }
+    const ziel = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+    if (ziel) ziel.scrollIntoView({ behavior: "instant" }); else window.scrollTo({ top: 0, behavior: "instant" });
+  };
+  window.addEventListener("hashchange", zeige);
+  if (reiter.some(r => "#" + r.id === location.hash)) zeige();
+})();
+
+/* Aufatmen: Licht geht langsam an, wenn der Satz ins Bild kommt */
+(() => {
+  const ziele = document.querySelectorAll(".aufatmen, .paragrafkarte, .neon-frage .licht, .aemr .licht");
+  if (!("IntersectionObserver" in window)) { ziele.forEach(z => z.classList.add("an")); return; }
+  const beob = new IntersectionObserver(e => e.forEach(x => { if (x.isIntersecting) { x.target.classList.add("an"); beob.unobserve(x.target); } }), { threshold: .5 });
+  ziele.forEach(z => beob.observe(z));
+})();
+
+
+/* Infomaterial anfordern */
+$("infoform").addEventListener("submit", e => {
+  e.preventDefault();
+  const f = $("i_fehler");
+  if (!wert("i_name")) { f.textContent = "Bitte tragen Sie Ihren Namen ein."; return; }
+  if (!wert("i_mail")) { f.textContent = "Bitte geben Sie Ihre E-Mail-Adresse an."; return; }
+  f.textContent = "";
+  const t = ["Hallo Marco,", "", "bitte schicken Sie mir Infomaterial zum Projekt Persönliches Budget per E-Mail.", "",
+    `Name: ${wert("i_name")}`, `Unternehmen: ${wert("i_firma") || "–"}`, `E-Mail: ${wert("i_mail")}`, "", "Viele Grüße", wert("i_name")].join("\n");
+  location.href = "mailto:" + MAIL + "?subject=" + encodeURIComponent("Infomaterial Persönliches Budget – " + wert("i_name")) + "&body=" + encodeURIComponent(t);
+  $("i_fertig").hidden = false;
+});
+
+/* ===== Texte bearbeiten (speichert in texte.json) ===== */
+const SEL = "h1,h2,h3,p,li,summary,figcaption,.zahl,.schritt h3,.kasse .tabs span,.kasse .label,.kasse .summe > span:first-child,.kasse .felder label,.kasse .zahlart b,.kasse .zahlart small";
+const editierbar = [...document.querySelectorAll(SEL)].filter(el => !el.closest(".werkzeug,script,a,.leiste,pre") && !el.matches("#fehler,#zahlhinweis,#kopiert,#summe,#brutto") && !el.querySelector("a,button,input,svg") && el.textContent.trim());
+editierbar.forEach((el, i) => el.dataset.k = "t" + i);
+const ERLAUBT = {B:"b", STRONG:"b", I:"i", EM:"i", BR:"br", MARK:"mark"};
+function sauber(el){
+  let out = "";
+  const lauf = k => { for (const c of k.childNodes) {
+    if (c.nodeType === 3) out += c.textContent.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    else if (c.nodeType === 1) { const tag = ERLAUBT[c.tagName];
+      if (tag === "br") out += "<br>";
+      else if (tag === "mark") { out += c.classList.contains("problem") ? '<mark class="problem">' : "<mark>"; lauf(c); out += "</mark>"; }
+      else if (tag) { out += "<" + tag + ">"; lauf(c); out += "</" + tag + ">"; }
+      else lauf(c); }
+  } };
+  lauf(el); return out.replace(/(<br>)+$/, "").trim();
+}
+function setze(el, html){ const tmp = document.createElement("div"); tmp.innerHTML = html; el.innerHTML = sauber(tmp); }
+let gespeichert = {};
+fetch("texte.json", {cache:"no-store"}).then(r => r.ok ? r.json() : {}).then(d => {
+  if (d && typeof d === "object" && d.texte && typeof d.texte === "object") { gespeichert = d.texte;
+    for (const [k, v] of Object.entries(gespeichert)) { const el = document.querySelector('[data-k="' + k + '"]'); if (el && typeof v === "string") setze(el, v); } }
+}).catch(() => {});
+const W = $;
+let vorher = {};
+function meldung(txt){ const m = W("w_meldung"); m.textContent = txt; m.hidden = !txt; }
+function modus(an){
+  document.body.classList.toggle("bearbeiten", an);
+  editierbar.forEach(el => { if (an) el.setAttribute("contenteditable", "true"); else el.removeAttribute("contenteditable"); });
+  W("w_start").hidden = an; W("w_speichern").hidden = !an; W("w_abbrechen").hidden = !an;
+  for (const id of ["w_mark", "w_problem", "w_weg"]) W(id).hidden = !an;
+}
+editierbar.forEach(el => {
+  el.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey && document.body.classList.contains("bearbeiten")) e.preventDefault(); });
+  el.addEventListener("paste", e => { if (!document.body.classList.contains("bearbeiten")) return; e.preventDefault();
+    document.execCommand("insertText", false, (e.clipboardData || window.clipboardData).getData("text/plain")); });
+});
+(async () => {
+  let ns = null;
+  try { ns = await window.claude?.use?.("artifact"); } catch (e) { ns = null; }
+  if (!ns) return;
+  /* Knopf „Texte bearbeiten“ abgeschaltet (Seite wird geteilt) – zum Wiedereinschalten: W("werkzeug").hidden = false; */
+  const imText = k => { const e = k && (k.nodeType === 1 ? k : k.parentNode); return e && e.closest ? e.closest("[data-k]") : null; };
+  function umhuelle(klasse){
+    const s = getSelection();
+    if (!s.rangeCount || s.isCollapsed) { meldung("Erst ein Wort mit der Maus markieren."); return; }
+    const r = s.getRangeAt(0);
+    if (!imText(r.commonAncestorContainer)) { meldung("Bitte nur innerhalb eines Textes markieren."); return; }
+    const m = document.createElement("mark"); if (klasse) m.className = klasse;
+    m.appendChild(r.extractContents()); r.insertNode(m);
+    m.querySelectorAll("mark").forEach(x => x.replaceWith(...x.childNodes));
+    s.removeAllRanges(); meldung("");
+  }
+  function entferne(){
+    const s = getSelection(); if (!s.rangeCount) return;
+    const k = s.anchorNode, e = k && (k.nodeType === 1 ? k : k.parentNode), m = e && e.closest ? e.closest("mark") : null;
+    if (!m) { meldung("In ein markiertes Wort klicken, dann Markierung weg."); return; }
+    m.replaceWith(...m.childNodes); meldung("");
+  }
+  for (const id of ["w_mark", "w_problem", "w_weg"]) W(id).addEventListener("mousedown", e => e.preventDefault());
+  W("w_mark").addEventListener("click", () => umhuelle(""));
+  W("w_problem").addEventListener("click", () => umhuelle("problem"));
+  W("w_weg").addEventListener("click", entferne);
+  W("w_start").addEventListener("click", () => { vorher = {}; editierbar.forEach(el => vorher[el.dataset.k] = el.innerHTML); meldung("Klicken Sie in einen Text und ändern Sie ihn."); modus(true); });
+  W("w_abbrechen").addEventListener("click", () => { editierbar.forEach(el => { if (el.dataset.k in vorher) el.innerHTML = vorher[el.dataset.k]; }); modus(false); meldung(""); });
+  W("w_speichern").addEventListener("click", async () => {
+    const neu = {...gespeichert}; let anzahl = 0;
+    editierbar.forEach(el => { if (el.innerHTML !== vorher[el.dataset.k]) { neu[el.dataset.k] = sauber(el); anzahl++; } });
+    if (!anzahl) { modus(false); meldung("Nichts geändert."); return; }
+    W("w_speichern").disabled = true; meldung("Speichere …");
+    try {
+      await ns.publish({"texte.json": {content: JSON.stringify({texte: neu}, null, 1), contentType: "application/json"}});
+      gespeichert = neu; modus(false); meldung("Gespeichert (" + anzahl + " " + (anzahl === 1 ? "Text" : "Texte") + ").");
+    } catch (err) {
+      const c = err && err.code;
+      if (c === "conflict") meldung("Eine neuere Fassung wurde geladen.");
+      else if (c === "not_writer" || c === "not_granted" || c === "consent_required") { modus(false); W("w_start").hidden = true; meldung("Diese Ansicht kann nur gelesen werden."); }
+      else meldung("Speichern hat nicht geklappt. Bitte noch einmal versuchen.");
+    } finally { W("w_speichern").disabled = false; }
+  });
+})();
+}
+</script>
+</body>
+</html>
